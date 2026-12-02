@@ -2,15 +2,8 @@
   "model_name": "conservative",
   "starting_cash": 100000.0,
   "transaction_cost_pct": 0.001,
-  "cash": 72010.25349023644,
+  "cash": 86879.98016737092,
   "positions": {
-    "MSFT": {
-      "ticker": "MSFT",
-      "shares": 31.519167364533413,
-      "entry_price": 507.1199951171875,
-      "entry_date": "2026-11-03",
-      "tranche_count": 1
-    },
     "GOOGL": {
       "ticker": "GOOGL",
       "shares": 57.29237807626037,
@@ -73,6 +66,15 @@
       "price": 165.0500030517578,
       "cash_delta": 20663.699693737566,
       "fee": 20.684384077815384
+    },
+    {
+      "date": "2026-12-02",
+      "ticker": "MSFT",
+      "action": "stop_loss",
+      "shares": -31.519167364533413,
+      "price": 472.239990234375,
+      "cash_delta": 14869.726677134468,
+      "fee": 14.88461128842289
     }
   ],
   "equity_curve": [
@@ -323,11 +325,15 @@
     {
       "date": "2026-11-30",
       "equity": 104276.81073779255
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 103658.61992626684
     }
   ],
   "last_known_prices": {
     "MSFT": 487.20001220703125,
-    "GOOGL": 295.1600036621094,
+    "GOOGL": 292.8598937988281,
     "NVDA": 125.52999877929688
   }
 }
