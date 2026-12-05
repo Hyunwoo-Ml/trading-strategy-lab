@@ -2,7 +2,7 @@
   "model_name": "price_model_1",
   "starting_cash": 100000.0,
   "transaction_cost_pct": 0.001,
-  "cash": 56337.16307909834,
+  "cash": 74026.05746061612,
   "positions": {
     "AMZN": {
       "ticker": "AMZN",
@@ -10,13 +10,6 @@
       "entry_price": 254.97999572753903,
       "entry_date": "2026-09-22",
       "tranche_count": 1
-    },
-    "MSFT": {
-      "ticker": "MSFT",
-      "shares": 39.34800218333395,
-      "entry_price": 495.83462595980603,
-      "entry_date": "2026-11-03",
-      "tranche_count": 2
     },
     "META": {
       "ticker": "META",
@@ -116,6 +109,15 @@
       "price": 560.8400268554688,
       "cash_delta": -9529.631576415437,
       "fee": 9.529631576415436
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "MSFT",
+      "action": "stop_loss",
+      "shares": -39.34800218333395,
+      "price": 450.0,
+      "cash_delta": 17688.89438151778,
+      "fee": 17.70660098250028
     }
   ],
   "equity_curve": [
@@ -366,12 +368,16 @@
     {
       "date": "2026-12-02",
       "equity": 96143.42533342233
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 94619.11718545094
     }
   ],
   "last_known_prices": {
-    "AMZN": 262.3500061035156,
+    "AMZN": 254.52000427246094,
     "MSFT": 472.239990234375,
     "NVDA": 150.9600067138672,
-    "META": 644.8300170898438
+    "META": 625.7000122070312
   }
 }

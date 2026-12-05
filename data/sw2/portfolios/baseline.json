@@ -11,13 +11,6 @@
       "entry_date": "2026-10-31",
       "tranche_count": 1
     },
-    "MSFT": {
-      "ticker": "MSFT",
-      "shares": 22.513690974666723,
-      "entry_price": 507.1199951171875,
-      "entry_date": "2026-11-03",
-      "tranche_count": 1
-    },
     "GOOGL": {
       "ticker": "GOOGL",
       "shares": 40.92312719732883,
@@ -30,6 +23,13 @@
       "shares": NaN,
       "entry_price": 560.8400268554688,
       "entry_date": "2026-11-20",
+      "tranche_count": 1
+    },
+    "NVDA": {
+      "ticker": "NVDA",
+      "shares": NaN,
+      "entry_price": 138.80999755859375,
+      "entry_date": "2026-12-04",
       "tranche_count": 1
     }
   },
@@ -121,6 +121,24 @@
       "action": "take_profit",
       "shares": NaN,
       "price": 165.0500030517578,
+      "cash_delta": NaN,
+      "fee": NaN
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "MSFT",
+      "action": "stop_loss",
+      "shares": -22.513690974666723,
+      "price": 450.0,
+      "cash_delta": 10121.029777661426,
+      "fee": 10.131160938600026
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "NVDA",
+      "action": "buy_1",
+      "shares": NaN,
+      "price": 138.80999755859375,
       "cash_delta": NaN,
       "fee": NaN
     }
@@ -377,13 +395,17 @@
     {
       "date": "2026-12-02",
       "equity": NaN
+    },
+    {
+      "date": "2026-12-04",
+      "equity": NaN
     }
   ],
   "last_known_prices": {
-    "TSLA": 422.7200012207031,
+    "TSLA": 410.6499938964844,
     "MSFT": 472.239990234375,
-    "GOOGL": 292.8598937988281,
-    "NVDA": 125.52999877929688,
-    "META": 644.8300170898438
+    "GOOGL": 285.3900146484375,
+    "NVDA": 138.80999755859375,
+    "META": 625.7000122070312
   }
 }

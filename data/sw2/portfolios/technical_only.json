@@ -2,7 +2,7 @@
   "model_name": "technical_only",
   "starting_cash": 100000.0,
   "transaction_cost_pct": 0.001,
-  "cash": 11101.900091159665,
+  "cash": 31557.316612370585,
   "positions": {
     "AMZN": {
       "ticker": "AMZN",
@@ -25,25 +25,11 @@
       "entry_date": "2026-11-16",
       "tranche_count": 2
     },
-    "MSFT": {
-      "ticker": "MSFT",
-      "shares": 22.053637632272356,
-      "entry_price": 484.5199890136719,
-      "entry_date": "2026-11-20",
-      "tranche_count": 1
-    },
     "META": {
       "ticker": "META",
       "shares": 19.05254217180506,
       "entry_price": 560.8400268554688,
       "entry_date": "2026-11-20",
-      "tranche_count": 1
-    },
-    "NVDA": {
-      "ticker": "NVDA",
-      "shares": 76.01581777024333,
-      "entry_price": 149.3000030517578,
-      "entry_date": "2026-11-25",
       "tranche_count": 1
     },
     "TSLA": {
@@ -234,6 +220,24 @@
       "price": 422.7200012207031,
       "cash_delta": -11798.259756015463,
       "fee": 11.798259756015463
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "MSFT",
+      "action": "stop_loss",
+      "shares": -22.053637632272356,
+      "price": 450.0,
+      "cash_delta": 9914.212797588038,
+      "fee": 9.92413693452256
+    },
+    {
+      "date": "2026-12-04",
+      "ticker": "NVDA",
+      "action": "stop_loss",
+      "shares": -76.01581777024333,
+      "price": 138.80999755859375,
+      "cash_delta": 10541.203723622883,
+      "fee": 10.551755479101985
     }
   ],
   "equity_curve": [
@@ -488,15 +492,19 @@
     {
       "date": "2026-12-02",
       "equity": 102940.79671670595
+    },
+    {
+      "date": "2026-12-04",
+      "equity": 99642.3086122614
     }
   ],
   "last_known_prices": {
-    "AMZN": 262.3500061035156,
-    "TSLA": 422.7200012207031,
-    "AAPL": 350.8800048828125,
-    "GOOGL": 292.8598937988281,
+    "AMZN": 254.52000427246094,
+    "TSLA": 410.6499938964844,
+    "AAPL": 345.8699951171875,
+    "GOOGL": 285.3900146484375,
     "MSFT": 472.239990234375,
     "NVDA": 151.7949981689453,
-    "META": 644.8300170898438
+    "META": 625.7000122070312
   }
 }
