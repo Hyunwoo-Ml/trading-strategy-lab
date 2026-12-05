@@ -1,0 +1,93 @@
+{
+ "generated_at": "2026-12-05T17:07:21Z",
+ "strip": [
+  {
+   "ticker": "SPY",
+   "label": "S&P 500",
+   "last": 728.08,
+   "change": -1.5,
+   "unit": "pct",
+   "as_of": "2026-12-04"
+  },
+  {
+   "ticker": "QQQ",
+   "label": "나스닥 100",
+   "last": 654.41,
+   "change": -2.64,
+   "unit": "pct",
+   "as_of": "2026-12-04"
+  },
+  {
+   "ticker": "^TNX",
+   "label": "미 10년물 금리",
+   "last": 5.022,
+   "change": -5.4,
+   "unit": "bp",
+   "as_of": "2026-12-04"
+  },
+  {
+   "ticker": "DX-Y.NYB",
+   "label": "달러인덱스",
+   "last": 104.9,
+   "change": -0.13,
+   "unit": "pct",
+   "as_of": "2026-12-04"
+  },
+  {
+   "ticker": "CL=F",
+   "label": "WTI 원유",
+   "last": 83.15,
+   "change": -1.43,
+   "unit": "pct",
+   "as_of": "2026-12-04"
+  },
+  {
+   "ticker": "GC=F",
+   "label": "금",
+   "last": 3783.3,
+   "change": 0.33,
+   "unit": "pct",
+   "as_of": "2026-12-04"
+  },
+  {
+   "ticker": "BTC-USD",
+   "label": "비트코인",
+   "last": 43124.5391,
+   "change": -4.92,
+   "unit": "pct",
+   "as_of": "2026-12-04"
+  },
+  {
+   "ticker": "^VIX",
+   "label": "VIX",
+   "last": 21.67,
+   "change": 17.39,
+   "unit": "pct",
+   "as_of": "2026-12-04"
+  }
+ ],
+ "fedwatch": {
+  "meeting": "2026-12-09",
+  "current_range": "3.75–4.00%",
+  "implied_change_bp": 25.4,
+  "hold": 0.0,
+  "cut": 0,
+  "hike": 1.0,
+  "move_bp": 25,
+  "outcomes": [
+   {
+    "change_bp": 25,
+    "prob": 0.985
+   },
+   {
+    "change_bp": 50,
+    "prob": 0.015
+   }
+  ],
+  "futures": {
+   "ZQZ26.CBT": 95.93000030517578,
+   "ZQF27.CBT": 95.83499908447266
+  },
+  "effective_rate": 3.89
+ }
+}

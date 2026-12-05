@@ -1,0 +1,647 @@
+{
+ "generated_at": "2026-12-05T17:07:23Z",
+ "macro": [
+  {
+   "id": "fd010290f8e1",
+   "time": "2026-12-05T11:17:31Z",
+   "source": "International Business Times",
+   "title": "OPEC's Influence Is Being 'Diluted' But Remains Relevant In The Age Of Trump, Expert Claims: Exclusive",
+   "link": "https://www.ibtimes.com/opec-influence-diminishing-global-oil-disruptions-3810547",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "OPEC의 영향력은 '분화'되고 있지만 트럼프 시대에도 여전히 유관하다, 전문가들의 주장:",
+   "ko_v": 6
+  },
+  {
+   "id": "472886dd7514",
+   "time": "2026-12-05T09:54:31Z",
+   "source": "Investing.com",
+   "title": "Saudi Arabia cuts January oil prices for Asia as supply recovery weighs",
+   "link": "https://finance.yahoo.com/energy/articles/saudi-arabia-cuts-january-oil-095431480.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "사우디아라비아는 공급 회복에 힘입어 1월 아시아 석유 가격을 감축했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "640ce7de600e",
+   "time": "2026-12-05T00:41:16Z",
+   "source": "Stocktwits",
+   "title": "The Weekly Spread: What Shaped US Treasury Yields And The Dollar This Week",
+   "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-spread-what-shaped-us-treasury-yields-and-the-dollar-this-week-3/cN5JmuXR9sn",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "채권",
+    "달러"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "주간 스프레드: 이번 주에 미국 국채 금리와 달러가 어떻게 형성되었는지",
+   "ko_v": 6
+  },
+  {
+   "id": "9cc2028b6425",
+   "time": "2026-12-04T22:58:08Z",
+   "source": "Stocktwits",
+   "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin — NVDA, TSLA, IBM, ANT In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "크립토"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "엔비디아 약점 가운데 S&P 500, 나스닥 펀드 마감 하위, 양자 보안 위험은 비트코인, NVDA, TSLA, IBM, ANT에 무게를 두고 있다",
+   "ko_v": 6
+  },
+  {
+   "id": "556b23dd42bf",
+   "time": "2026-12-04T22:15:04Z",
+   "source": "Investing.com",
+   "title": "Hedge funds boost bullish Brent oil bets at fastest pace since August",
+   "link": "https://finance.yahoo.com/energy/articles/hedge-funds-boost-bullish-brent-221504215.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "헤지펀드는 8월 이후 가장 빠른 속도로 브렌트 오일 베팅을 올리고 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "5a08425eaad1",
+   "time": "2026-12-04T21:54:27Z",
+   "source": "TheStreet",
+   "title": "Sphere Labs CEO says AI might be the last invention",
+   "link": "https://www.thestreet.com/crypto/innovation/sphere-labs-ceo-says-ai-might-be-the-last-invention",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "스피어랩의 CEO는 인공지능이 마지막 발명품일 수 있다고 말했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "8832425ba702",
+   "time": "2026-12-04T20:32:01Z",
+   "source": "Barchart",
+   "title": "Dollar Drops as US Nov Payrolls Unexpectedly Fall",
+   "link": "https://www.barchart.com/story/news/9146934/dollar-drops-as-us-nov-payrolls-unexpectedly-fall",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "고용",
+    "달러"
+   ],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "미국 11월 월급이 예기치 않게 하락함에 따라 달러가 떨어진다",
+   "ko_v": 6
+  },
+  {
+   "id": "741d128fb208",
+   "time": "2026-12-04T19:52:21Z",
+   "source": "Bloomberg",
+   "title": "Crypto Space Is 'Melting' Due to AI Fears, McGlone Says",
+   "link": "https://finance.yahoo.com/video/crypto-space-melting-ai-fears-195221563.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "AI",
+    "크립토"
+   ],
+   "impact": "negative",
+   "importance": 2,
+   "title_ko": "크립토 공간은 인공지능에 대한 두려움으로 인해 '융합'되고 있다고 맥클론이 말한다",
+   "ko_v": 6
+  },
+  {
+   "id": "a4aed83cfda3",
+   "time": "2026-12-04T19:49:18Z",
+   "source": "Reuters",
+   "title": "Dollar drops after jobs report but set for weekly gain",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/dollar-heads-sixth-weekly-gain-021529818.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "고용",
+    "달러"
+   ],
+   "impact": "positive",
+   "importance": 3,
+   "title_ko": "일자리 보고 후 달러가 하락하지만 주간 이익으로 설정",
+   "ko_v": 6
+  },
+  {
+   "id": "8a7a64bd47a6",
+   "time": "2026-12-04T19:12:00Z",
+   "source": "The Wall Street Journal",
+   "title": "Gold Futures Pick Up on Weaker-Than-Expected U.S. Payrolls",
+   "link": "https://www.wsj.com/finance/commodities-futures/gold-drops-amid-interest-rate-headwinds-8e78e468?siteid=yhoof2&yptr=yahoo",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "고용"
+   ],
+   "impact": "negative",
+   "importance": 3,
+   "title_ko": "금 선물은 예상 보다 더 약한 미국 월급 순서를 끌어 올리고 있다",
+   "ko_v": 6
+  },
+  {
+   "id": "44cc98277101",
+   "time": "2026-12-04T17:22:25Z",
+   "source": "Barrons.com",
+   "title": "Yen Boost Is Good News for Treasuries",
+   "link": "https://www.barrons.com/livecoverage/stock-market-news-today-120426/card/yen-boost-is-good-news-for-treasuries-yx9ClnRsD0bjaEKDKnQA?siteid=yhoof2&yptr=yahoo",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "채권",
+    "달러"
+   ],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "예인 증강은 재무권 에 대한 좋은 소식 이다",
+   "ko_v": 6
+  },
+  {
+   "id": "01ffa1c84c19",
+   "time": "2026-12-04T16:26:38Z",
+   "source": "Reuters",
+   "title": "Crypto rout unlikely to fuel unwind of stablecoin Treasury holdings",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/crypto-rout-unlikely-fuel-unwind-162638101.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "채권",
+    "크립토"
+   ],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "암호화폐 파동은 스테이블코인 재무 보유의 완화를 촉진하지 않을 가능성이 높습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "afc53c556d06",
+   "time": "2026-12-04T13:55:00Z",
+   "source": "SEC",
+   "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 나스닥이 마이크로캡 IPO 신청에 대한 검토에서 코팅 규칙을 준수하지 않은 것에 대해 청구합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "e97b07a65db5",
+   "time": "2026-12-04T11:47:02Z",
+   "source": "SEC",
+   "title": "SEC Charges Freedom Holding Corp. and CEO Timur Turlov with Fraud",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-121-sec-charges-freedom-holding-corp-ceo-timur-turlov-fraud",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 Freedom Holding Corp와 CEO Timur Turlov을 사기 혐의로 기소했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "d4545c65b91a",
+   "time": "2026-12-02T18:15:00Z",
+   "source": "SEC",
+   "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "실적"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 투자 자문자의 대리투표 책임에 관한 가이드라인을 발표했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "cf698cd43912",
+   "time": "2026-12-01T21:00:52Z",
+   "source": "SEC",
+   "title": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 보안 기반 swap 보고 위반으로 모건스탠리 단체를 부과합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "2e3e6c51f1d2",
+   "time": "2026-12-01T20:46:31Z",
+   "source": "Barchart",
+   "title": "3 Reasons Why Bonds Look Better Than Stocks Over the Long Term",
+   "link": "https://www.barchart.com/story/news/9086621/3-reasons-why-bonds-look-better-than-stocks-over-the-long-term",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "채권"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "장기적 으로 채권 이 주식 보다 낫게 보이는 3 가지 이유",
+   "ko_v": 6
+  }
+ ],
+ "company": [
+  {
+   "id": "55b00070d52b",
+   "time": "2026-12-05T16:54:19Z",
+   "source": "Investor's Business Daily",
+   "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-sp-500-breaks-openai-nvidia-fed-rate-hike-23-hour-trading/?src=A00220&yptr=yahoo",
+   "kind": "company",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "다우 존스 선물증권: S&P 500 파업 지원, 엔비디아 지연 10Q; 사주지역의 4 주식",
+   "ko_v": 6
+  },
+  {
+   "id": "febcd97b1e46",
+   "time": "2026-12-05T16:27:54Z",
+   "source": "Yahoo Finance",
+   "title": "A US government stake in Nvidia would cost more than $300 billion: Chart of the Day",
+   "link": "https://finance.yahoo.com/markets/article/a-us-government-stake-in-nvidia-would-cost-more-than-300-billion-chart-of-the-day-162754505.html",
+   "kind": "company",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "엔비디아에 대한 미국 정부의 주가는 3천억 달러가 넘는다",
+   "ko_v": 6
+  },
+  {
+   "id": "f5f24408c0f7",
+   "time": "2026-12-05T15:56:48Z",
+   "source": "TIKR",
+   "title": "Musk Says Cybercab Could Make “About 10 Times the Profit of the Cybertruck.” Uber and Lyft Are on the Other Side",
+   "link": "https://www.tikr.com/blog/musk-says-cybercab-could-make-about-10-times-the-profit-of-the-cybertruck-uber-and-lyft-are-on-the-other-side?ref=yahoofinance&tlnk=yf-261205-p93297p4",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [
+    "실적"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "머스크는 사이버카브가 \"사이버트럭의 10배 이상의 실적을 올릴 수 있다고\" 말했습니다. 우버와 라이프트는 반대편에 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "b1d1b85a2899",
+   "time": "2026-12-05T15:36:33Z",
+   "source": "TIKR",
+   "title": "TSMC Is Down 26% From Its October High, but C.C. Wei Doesn’t Have “Any More Wafers to Share”",
+   "link": "https://www.tikr.com/blog/tsmc-is-down-26-from-its-october-high-but-c-c-wei-doesnt-have-any-more-wafers-to-share?ref=yahoofinance&tlnk=yf-261205-hqfg3gwh",
+   "kind": "company",
+   "tickers": [
+    "TSM"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "TSMC는 10월 최고 수준에서 26% 떨어졌지만, C.C. 웨이는 \"더 많은 웨이퍼를 공유할 수 없다\"",
+   "ko_v": 6
+  },
+  {
+   "id": "4539f067ad54",
+   "time": "2026-12-05T15:24:04Z",
+   "source": "TIKR",
+   "title": "Tesla’s Fremont Optimus Line Is “Installed & Commissioned” at 1 Million a Year. But There’s a Price",
+   "link": "https://www.tikr.com/blog/teslas-fremont-optimus-line-is-installed-commissioned-at-1-million-a-year-but-theres-a-price?ref=yahoofinance&tlnk=yf-261205-9x384pp6",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "테슬라의 프리몬트 옵티머스 라인은 연간 1백만 달러에 설치되어 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "46dc7e0f42ca",
+   "time": "2026-12-05T14:51:05Z",
+   "source": "TIKR",
+   "title": "No Tesla App Store: Musk Says Its Install Base Is “Off by a Few Orders of Magnitude” From iOS",
+   "link": "https://www.tikr.com/blog/no-tesla-app-store-musk-says-its-install-base-is-off-by-a-few-orders-of-magnitude-from-ios?ref=yahoofinance&tlnk=yf-261205-3v8mxmg7",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "테슬라 앱스토어 없습니다: 머스크는 iOS에서 설치 기반이 \"몇 가지 크기의 주문으로 종료되었다\"고 말했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "88067d3b97ff",
+   "time": "2026-12-05T13:36:14Z",
+   "source": "TIKR",
+   "title": "Tesla’s Robotaxi Is “Coming Next” to Las Vegas, Where Uber Already Runs Driverless Rivals",
+   "link": "https://www.tikr.com/blog/teslas-robotaxi-is-coming-next-to-las-vegas-where-uber-already-runs-driverless-rivals?ref=yahoofinance&tlnk=yf-261205-pf259g8q",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "테슬라의 로봇 택시는 라스베이거스로 \"다음으로 올 것\"인데, 우버는 이미 운전자 없는 라이벌들을 달리고 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "6fc75b62dd0a",
+   "time": "2026-12-05T13:27:32Z",
+   "source": "TIKR",
+   "title": "Tesla’s Megafactory Texas Builds “200 Megapack 3s/Week.” Here’s Why That Matters for Tesla’s Margins",
+   "link": "https://www.tikr.com/blog/teslas-megafactory-texas-builds-200-megapack-3s-week-heres-why-that-matters-for-teslas-margins?ref=yahoofinance&tlnk=yf-261205-f7g8vc8q",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "테슬라의 메가팩토리 텍사스는 \"주당 200 메가파크 3s\"를 만들고 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "d943c1b5aecc",
+   "time": "2026-12-05T13:11:14Z",
+   "source": "TIKR",
+   "title": "Tesla Has “1.7 Million Customers” Paying for FSD as China Gives a Partial Nod. Jim Chanos Isn’t Impressed",
+   "link": "https://www.tikr.com/blog/tesla-has-1-7-million-customers-paying-for-fsd-as-china-gives-a-partial-nod-jim-chanos-isnt-impressed?ref=yahoofinance&tlnk=yf-261205-mx83j2mg",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [
+    "미중"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "테슬라는 \"1700만 명의 고객\"이 FSD를 지불하고 있습니다. 중국은 부분적으로 노드합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "3d24ee9a7d53",
+   "time": "2026-12-05T13:02:26Z",
+   "source": "TIKR",
+   "title": "Tesla Says Terafab Will Produce “1 Million Wafers a Month” After 2032. First Comes the Capex Bill",
+   "link": "https://www.tikr.com/blog/tesla-says-terafab-will-produce-1-million-wafers-a-month-after-2032-first-comes-the-capex-bill?ref=yahoofinance&tlnk=yf-261205-gcxc52m6",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "테슬라는 2032년 이후 '테라파브'가 한 달에 1백만 개의 웨이퍼를 생산할 것이라고 말했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "9e400df7a455",
+   "time": "2026-12-05T12:44:09Z",
+   "source": "TIKR",
+   "title": "Musk Says “Memory Bandwidth Is a Constraint” for Tesla’s Next AI Chip. That’s Good News for Micron",
+   "link": "https://www.tikr.com/blog/musk-says-memory-bandwidth-is-a-constraint-for-teslas-next-ai-chip-thats-good-news-for-micron?ref=yahoofinance&tlnk=yf-261205-r9c7w36f",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [
+    "AI",
+    "반도체"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "머스크는 테슬라의 다음 인공지능 반도체에 대해 \"기억 대역폭은 한계\"라고 말했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "10c495a36864",
+   "time": "2026-12-05T12:27:45Z",
+   "source": "Yahoo Finance",
+   "title": "Nvidia stock erases most of Jensen Huang return gains as Polymarket exit odds hit 40%",
+   "link": "https://finance.yahoo.com/markets/article/nvidia-stock-erases-most-of-jensen-huang-return-gains-as-polymarket-exit-odds-hit-40-122745137.html",
+   "kind": "company",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "엔비디아 주식은 폴리마켓 출입률이 40%에 달하면서 젠센 후앙의 실적성 대부분을 지워버렸다",
+   "ko_v": 6
+  },
+  {
+   "id": "574092ca84bd",
+   "time": "2026-12-05T12:15:00Z",
+   "source": "Bloomberg",
+   "title": "Meta’s Muse Puts Britain’s Banks on the Offensive Over AI Agents",
+   "link": "https://finance.yahoo.com/technology/ai/articles/meta-muse-puts-britain-banks-121500921.html",
+   "kind": "company",
+   "tickers": [
+    "META"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "메타의 뮤즈는 영국 은행들이 인공지능 에이전트에 대한 공격에 시달린다",
+   "ko_v": 6
+  },
+  {
+   "id": "36db2dab05be",
+   "time": "2026-12-05T11:05:30Z",
+   "source": "TIKR",
+   "title": "Waymo Shareholders May Get to Sell at a $140 Billion Valuation. Here’s What That Means for Alphabet",
+   "link": "https://www.tikr.com/blog/waymo-shareholders-may-get-to-sell-at-a-140-billion-valuation-heres-what-that-means-for-alphabet?ref=yahoofinance&tlnk=yf-261205-r3v26mwx",
+   "kind": "company",
+   "tickers": [
+    "GOOGL"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "웨이모 주주들은 1,400억 달러에 팔릴 수 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "cd798ffe4120",
+   "time": "2026-12-05T07:22:22Z",
+   "source": "Stocktwits",
+   "title": "Trump Admin Reportedly Insists TSMC’s Arizona Investment Is Now At $365B Despite Denial From Chipmaker",
+   "link": "https://stocktwits.com/news-articles/markets/equity/trump-insists-tsmc-arizona-investment-365b-despite-denial/cN5JvkHR9sr",
+   "kind": "company",
+   "tickers": [
+    "TSM"
+   ],
+   "topics": [
+    "반도체"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "트럼프 행정부는 TSMC의 애리조나 투자가 반도체 기업로부터 거부에도 불구하고 현재 365억 달러에 달한다고 주장합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "7f62764048f4",
+   "time": "2026-12-05T03:59:12Z",
+   "source": "Stocktwits",
+   "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
+   "link": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-invest-sells-pltr-amzn-shop-net-buys-beam/cN5JpPIR9sY",
+   "kind": "company",
+   "tickers": [
+    "PLTR"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "캐티 우드 (Cathie Wood) 이 주도한 ARK투자업은 PLTR, AMZN, SHOP, NET 주식을 팔지만 CRISPR 기술에 종사하는 바이오테크 기업을 습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "04af60af364e",
+   "time": "2026-12-05T01:55:12Z",
+   "source": "Reuters",
+   "title": "TSMC says it has not increased investment in Arizona factory",
+   "link": "https://finance.yahoo.com/technology/articles/tsmc-says-not-increased-investment-014625801.html",
+   "kind": "company",
+   "tickers": [
+    "TSM"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "TSMC는 애리조나 공장에서 투자를 늘리지 않았다고 합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "4f49dcb8176e",
+   "time": "2026-12-05T00:26:08Z",
+   "source": "Yahoo Finance",
+   "title": "Jensen Huang said 'I do not recall' 138 times in Nvidia spy-probe testimony",
+   "link": "https://finance.yahoo.com/markets/article/jensen-huang-said-i-do-not-recall-138-times-in-nvidia-spy-probe-testimony-002608945.html",
+   "kind": "company",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [
+    "규제"
+   ],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "젠센 후앙은 엔비디아 스파이 탐사 증언에서 138번 '나는 기억하지 않는다'고 말했다",
+   "ko_v": 6
+  },
+  {
+   "id": "675dd7a0ce57",
+   "time": "2026-12-04T22:39:27Z",
+   "source": "TIKR",
+   "title": "Mark Zuckerberg’s Meta Stake Has Lost $52 Billion Since September. 12 Million of His Shares Are Pledged as Collateral",
+   "link": "https://www.tikr.com/blog/mark-zuckerbergs-meta-stake-has-lost-52-billion-since-september-12-million-of-his-shares-are-pledged-as-collateral?ref=yahoofinance&tlnk=yf-261205-j4qhrm57",
+   "kind": "company",
+   "tickers": [
+    "META"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "마크 저커버그의 메타 주식은 9월 이후 520억 달러를 잃었다",
+   "ko_v": 6
+  },
+  {
+   "id": "8b545241f392",
+   "time": "2026-12-04T15:17:24Z",
+   "source": "Investor's Business Daily",
+   "title": "Palantir Stock Monitors Multiple Buy Points. Wall Street Watches.",
+   "link": "https://www.investors.com/research/ibd-stock-analysis/palantir-stock-pltr-monitors-multiple-buy-points-wall-street-watches/?src=A00220&yptr=yahoo",
+   "kind": "company",
+   "tickers": [
+    "PLTR"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "팔란티어 주식 모니터, 월스트리트 시계",
+   "ko_v": 6
+  },
+  {
+   "id": "4c1c8ef234f2",
+   "time": "2026-12-04T14:59:12Z",
+   "source": "Barchart",
+   "title": "A $100 Billion Reason to Buy Palantir Stock Now",
+   "link": "https://www.barchart.com/story/news/9141821/a-100-billion-reason-to-buy-palantir-stock-now",
+   "kind": "company",
+   "tickers": [
+    "PLTR"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "지금 팔란티어 주식을 사야 할 1,000억 달러의 이유",
+   "ko_v": 6
+  },
+  {
+   "id": "a0bd935dd0e1",
+   "time": "2026-12-04T13:21:45Z",
+   "source": "Trefis",
+   "title": "Management Raised The Bar For Palantir Stock; Does The Chart Agree?",
+   "link": "https://www.trefis.com/stock/pltr/articles/631414/management-raised-the-bar-for-palantir-stock-does-the-chart-agree/2026-12-04",
+   "kind": "company",
+   "tickers": [
+    "PLTR"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "매니지먼트는 팔란티어 주식을 위해 바를 올렸다. 차트가 동의합니까?",
+   "ko_v": 6
+  }
+ ],
+ "errors": [
+  "미 노동통계국: 403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+ ]
+}
