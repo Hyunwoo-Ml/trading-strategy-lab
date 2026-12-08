@@ -18,13 +18,6 @@
       "entry_date": "2026-11-03",
       "tranche_count": 1
     },
-    "META": {
-      "ticker": "META",
-      "shares": NaN,
-      "entry_price": 560.8400268554688,
-      "entry_date": "2026-11-20",
-      "tranche_count": 1
-    },
     "NVDA": {
       "ticker": "NVDA",
       "shares": NaN,
@@ -139,6 +132,15 @@
       "action": "buy_1",
       "shares": NaN,
       "price": 138.80999755859375,
+      "cash_delta": NaN,
+      "fee": NaN
+    },
+    {
+      "date": "2026-12-07",
+      "ticker": "META",
+      "action": "take_profit",
+      "shares": NaN,
+      "price": 650.5999755859375,
       "cash_delta": NaN,
       "fee": NaN
     }
@@ -399,13 +401,17 @@
     {
       "date": "2026-12-04",
       "equity": NaN
+    },
+    {
+      "date": "2026-12-07",
+      "equity": NaN
     }
   ],
   "last_known_prices": {
-    "TSLA": 410.6499938964844,
+    "TSLA": 368.1199951171875,
     "MSFT": 472.239990234375,
-    "GOOGL": 285.3900146484375,
-    "NVDA": 138.80999755859375,
+    "GOOGL": 287.75,
+    "NVDA": 130.8699951171875,
     "META": 625.7000122070312
   }
 }
