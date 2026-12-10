@@ -1,26 +1,26 @@
 {
-  "run_date": "2026-12-08",
+  "run_date": "2026-12-09",
   "comparisons": [
     {
       "model_a": "baseline",
       "model_b": "technical_only",
       "mean_daily_return_a": -4.968944099374887e-06,
-      "mean_daily_return_b": 0.0016542262989772533,
-      "t_statistic": -0.5618358097261522,
-      "p_value": 0.5777093378852374,
+      "mean_daily_return_b": 0.0015966981253538897,
+      "t_statistic": -0.5571058513715923,
+      "p_value": 0.5808097972498523,
       "n_a": 23,
-      "n_b": 37,
-      "cohens_d": -0.11723888568390001,
-      "p_value_adjusted": 0.8648918032329564,
+      "n_b": 38,
+      "cohens_d": -0.11412255354655988,
+      "p_value_adjusted": 0.8297282817855033,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": false,
-      "p_value_block_bootstrap": 0.47626186906546725,
+      "p_value_block_bootstrap": 0.4732633683158421,
       "governance": {
         "model_a": "baseline",
         "model_b": "technical_only",
         "verdict": "hold",
         "reasons": [
-          "not statistically significant: p=0.8649 >= alpha=0.05"
+          "not statistically significant: p=0.8297 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -29,22 +29,22 @@
       "model_a": "baseline",
       "model_b": "conservative",
       "mean_daily_return_a": -4.968944099374887e-06,
-      "mean_daily_return_b": 0.0003427434111100261,
-      "t_statistic": -0.23914139388349567,
-      "p_value": 0.8120140868146279,
+      "mean_daily_return_b": 0.00031356761397480335,
+      "t_statistic": -0.2235461212687039,
+      "p_value": 0.8240398635204977,
       "n_a": 23,
-      "n_b": 49,
-      "cohens_d": -0.041255999014939156,
-      "p_value_adjusted": 0.9022378742384756,
+      "n_b": 50,
+      "cohens_d": -0.03805531895447594,
+      "p_value_adjusted": 0.8856319663800557,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": false,
-      "p_value_block_bootstrap": 0.7736131934032984,
+      "p_value_block_bootstrap": 0.7831084457771115,
       "governance": {
         "model_a": "baseline",
         "model_b": "conservative",
         "verdict": "hold",
         "reasons": [
-          "not statistically significant: p=0.9022 >= alpha=0.05"
+          "not statistically significant: p=0.8856 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -53,22 +53,22 @@
       "model_a": "baseline",
       "model_b": "price_model_1",
       "mean_daily_return_a": -4.968944099374887e-06,
-      "mean_daily_return_b": -0.00048036745154308476,
-      "t_statistic": 0.537258034631256,
-      "p_value": 0.5943946872918604,
+      "mean_daily_return_b": -0.0006435279278233742,
+      "t_statistic": 0.7284666876483604,
+      "p_value": 0.4709133788979857,
       "n_a": 23,
-      "n_b": 37,
-      "cohens_d": 0.11211121254243019,
-      "p_value_adjusted": 0.8648918032329564,
+      "n_b": 38,
+      "cohens_d": 0.1492270344494926,
+      "p_value_adjusted": 0.8297282817855033,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": false,
-      "p_value_block_bootstrap": 0.4737631184407796,
+      "p_value_block_bootstrap": 0.3428285857071464,
       "governance": {
         "model_a": "baseline",
         "model_b": "price_model_1",
         "verdict": "hold",
         "reasons": [
-          "not statistically significant: p=0.8649 >= alpha=0.05"
+          "not statistically significant: p=0.8297 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -77,22 +77,22 @@
       "model_a": "baseline",
       "model_b": "price_model_2",
       "mean_daily_return_a": -4.968944099374887e-06,
-      "mean_daily_return_b": -0.0006086575862328645,
-      "t_statistic": 0.44018708872689155,
-      "p_value": 0.6624332480005873,
+      "mean_daily_return_b": -0.0008773925735723273,
+      "t_statistic": 0.6407148327112362,
+      "p_value": 0.5256565402138181,
       "n_a": 23,
-      "n_b": 37,
-      "cohens_d": 0.09185460883034456,
-      "p_value_adjusted": 0.8648918032329564,
+      "n_b": 38,
+      "cohens_d": 0.1312502002410423,
+      "p_value_adjusted": 0.8297282817855033,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": false,
-      "p_value_block_bootstrap": 0.5552223888055972,
+      "p_value_block_bootstrap": 0.3893053473263368,
       "governance": {
         "model_a": "baseline",
         "model_b": "price_model_2",
         "verdict": "hold",
         "reasons": [
-          "not statistically significant: p=0.8649 >= alpha=0.05"
+          "not statistically significant: p=0.8297 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -100,23 +100,23 @@
     {
       "model_a": "technical_only",
       "model_b": "conservative",
-      "mean_daily_return_a": 0.0016542262989772533,
-      "mean_daily_return_b": 0.0003427434111100261,
-      "t_statistic": 0.39842141772734535,
-      "p_value": 0.6919134425863651,
-      "n_a": 37,
-      "n_b": 49,
-      "cohens_d": 0.09332383755383811,
-      "p_value_adjusted": 0.8648918032329564,
+      "mean_daily_return_a": 0.0015966981253538897,
+      "mean_daily_return_b": 0.00031356761397480335,
+      "t_statistic": 0.39988902225706424,
+      "p_value": 0.6907896847450693,
+      "n_a": 38,
+      "n_b": 50,
+      "cohens_d": 0.09236813722684807,
+      "p_value_adjusted": 0.8634871059313366,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": false,
-      "p_value_block_bootstrap": 0.6111944027986007,
+      "p_value_block_bootstrap": 0.6041979010494752,
       "governance": {
         "model_a": "technical_only",
         "model_b": "conservative",
         "verdict": "hold",
         "reasons": [
-          "not statistically significant: p=0.8649 >= alpha=0.05"
+          "not statistically significant: p=0.8635 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -124,23 +124,23 @@
     {
       "model_a": "technical_only",
       "model_b": "price_model_1",
-      "mean_daily_return_a": 0.0016542262989772533,
-      "mean_daily_return_b": -0.00048036745154308476,
-      "t_statistic": 0.6924032750206353,
-      "p_value": 0.4924579367680455,
-      "n_a": 37,
-      "n_b": 37,
-      "cohens_d": 0.1609804915592723,
-      "p_value_adjusted": 0.8648918032329564,
+      "mean_daily_return_a": 0.0015966981253538897,
+      "mean_daily_return_b": -0.0006435279278233742,
+      "t_statistic": 0.7453420555984523,
+      "p_value": 0.46004432083877494,
+      "n_a": 38,
+      "n_b": 38,
+      "cohens_d": 0.17099319466971202,
+      "p_value_adjusted": 0.8297282817855033,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": false,
-      "p_value_block_bootstrap": 0.35732133933033483,
+      "p_value_block_bootstrap": 0.34132933533233384,
       "governance": {
         "model_a": "technical_only",
         "model_b": "price_model_1",
         "verdict": "hold",
         "reasons": [
-          "not statistically significant: p=0.8649 >= alpha=0.05"
+          "not statistically significant: p=0.8297 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -148,23 +148,23 @@
     {
       "model_a": "technical_only",
       "model_b": "price_model_2",
-      "mean_daily_return_a": 0.0016542262989772533,
-      "mean_daily_return_b": -0.0006086575862328645,
-      "t_statistic": 0.694974129996108,
-      "p_value": 0.49023592513193165,
-      "n_a": 37,
-      "n_b": 37,
-      "cohens_d": 0.1615782032001753,
-      "p_value_adjusted": 0.8648918032329564,
+      "mean_daily_return_a": 0.0015966981253538897,
+      "mean_daily_return_b": -0.0008773925735723273,
+      "t_statistic": 0.7777423634702915,
+      "p_value": 0.440191770727759,
+      "n_a": 38,
+      "n_b": 38,
+      "cohens_d": 0.17842633507776207,
+      "p_value_adjusted": 0.8297282817855033,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": false,
-      "p_value_block_bootstrap": 0.3548225887056472,
+      "p_value_block_bootstrap": 0.31584207896051975,
       "governance": {
         "model_a": "technical_only",
         "model_b": "price_model_2",
         "verdict": "hold",
         "reasons": [
-          "not statistically significant: p=0.8649 >= alpha=0.05"
+          "not statistically significant: p=0.8297 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -172,23 +172,23 @@
     {
       "model_a": "conservative",
       "model_b": "price_model_1",
-      "mean_daily_return_a": 0.0003427434111100261,
-      "mean_daily_return_b": -0.00048036745154308476,
-      "t_statistic": 0.4835930041128454,
-      "p_value": 0.6300615012268963,
-      "n_a": 49,
-      "n_b": 37,
-      "cohens_d": 0.09726818379337623,
-      "p_value_adjusted": 0.8648918032329564,
+      "mean_daily_return_a": 0.00031356761397480335,
+      "mean_daily_return_b": -0.0006435279278233742,
+      "t_statistic": 0.5721012085238724,
+      "p_value": 0.5688931511566493,
+      "n_a": 50,
+      "n_b": 38,
+      "cohens_d": 0.11406582411800191,
+      "p_value_adjusted": 0.8297282817855033,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": false,
-      "p_value_block_bootstrap": 0.5407296351824088,
+      "p_value_block_bootstrap": 0.4682658670664668,
       "governance": {
         "model_a": "conservative",
         "model_b": "price_model_1",
         "verdict": "hold",
         "reasons": [
-          "not statistically significant: p=0.8649 >= alpha=0.05"
+          "not statistically significant: p=0.8297 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -196,23 +196,23 @@
     {
       "model_a": "conservative",
       "model_b": "price_model_2",
-      "mean_daily_return_a": 0.0003427434111100261,
-      "mean_daily_return_b": -0.0006086575862328645,
-      "t_statistic": 0.47600321103825,
-      "p_value": 0.6353167741587948,
-      "n_a": 49,
-      "n_b": 37,
-      "cohens_d": 0.10083745890388328,
-      "p_value_adjusted": 0.8648918032329564,
+      "mean_daily_return_a": 0.00031356761397480335,
+      "mean_daily_return_b": -0.0008773925735723273,
+      "t_statistic": 0.6042735964275415,
+      "p_value": 0.5472669635275842,
+      "n_a": 50,
+      "n_b": 38,
+      "cohens_d": 0.12684593391976412,
+      "p_value_adjusted": 0.8297282817855033,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": false,
-      "p_value_block_bootstrap": 0.5472263868065967,
+      "p_value_block_bootstrap": 0.4332833583208396,
       "governance": {
         "model_a": "conservative",
         "model_b": "price_model_2",
         "verdict": "hold",
         "reasons": [
-          "not statistically significant: p=0.8649 >= alpha=0.05"
+          "not statistically significant: p=0.8297 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -220,23 +220,23 @@
     {
       "model_a": "price_model_1",
       "model_b": "price_model_2",
-      "mean_daily_return_a": -0.00048036745154308476,
-      "mean_daily_return_b": -0.0006086575862328645,
-      "t_statistic": 0.07860408818282885,
-      "p_value": 0.9376025456000892,
-      "n_a": 37,
-      "n_b": 37,
-      "cohens_d": 0.018275079293729606,
-      "p_value_adjusted": 0.9376025456000892,
+      "mean_daily_return_a": -0.0006435279278233742,
+      "mean_daily_return_b": -0.0008773925735723273,
+      "t_statistic": 0.14441569197799342,
+      "p_value": 0.8856319663800557,
+      "n_a": 38,
+      "n_b": 38,
+      "cohens_d": 0.03313123195755636,
+      "p_value_adjusted": 0.8856319663800557,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": false,
-      "p_value_block_bootstrap": 0.9175412293853074,
+      "p_value_block_bootstrap": 0.84007996001999,
       "governance": {
         "model_a": "price_model_1",
         "model_b": "price_model_2",
         "verdict": "hold",
         "reasons": [
-          "not statistically significant: p=0.9376 >= alpha=0.05"
+          "not statistically significant: p=0.8856 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
