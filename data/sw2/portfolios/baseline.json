@@ -18,11 +18,25 @@
       "entry_date": "2026-11-03",
       "tranche_count": 1
     },
-    "NVDA": {
-      "ticker": "NVDA",
+    "AAPL": {
+      "ticker": "AAPL",
       "shares": NaN,
-      "entry_price": 138.80999755859375,
-      "entry_date": "2026-12-04",
+      "entry_price": 341.42999267578125,
+      "entry_date": "2026-12-10",
+      "tranche_count": 1
+    },
+    "MSFT": {
+      "ticker": "MSFT",
+      "shares": NaN,
+      "entry_price": 441.6000061035156,
+      "entry_date": "2026-12-10",
+      "tranche_count": 1
+    },
+    "META": {
+      "ticker": "META",
+      "shares": NaN,
+      "entry_price": 649.3400268554688,
+      "entry_date": "2026-12-10",
       "tranche_count": 1
     }
   },
@@ -141,6 +155,42 @@
       "action": "take_profit",
       "shares": NaN,
       "price": 650.5999755859375,
+      "cash_delta": NaN,
+      "fee": NaN
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "AAPL",
+      "action": "buy_1",
+      "shares": NaN,
+      "price": 341.42999267578125,
+      "cash_delta": NaN,
+      "fee": NaN
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "MSFT",
+      "action": "buy_1",
+      "shares": NaN,
+      "price": 441.6000061035156,
+      "cash_delta": NaN,
+      "fee": NaN
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "NVDA",
+      "action": "stop_loss",
+      "shares": NaN,
+      "price": 125.56999969482422,
+      "cash_delta": NaN,
+      "fee": NaN
+    },
+    {
+      "date": "2026-12-10",
+      "ticker": "META",
+      "action": "buy_1",
+      "shares": NaN,
+      "price": 649.3400268554688,
       "cash_delta": NaN,
       "fee": NaN
     }
@@ -413,13 +463,18 @@
     {
       "date": "2026-12-09",
       "equity": NaN
+    },
+    {
+      "date": "2026-12-10",
+      "equity": NaN
     }
   ],
   "last_known_prices": {
-    "TSLA": 349.0199890136719,
-    "MSFT": 472.239990234375,
-    "GOOGL": 282.5400085449219,
+    "TSLA": 347.8699951171875,
+    "MSFT": 441.6000061035156,
+    "GOOGL": 271.9800109863281,
     "NVDA": 132.82000732421875,
-    "META": 625.7000122070312
+    "META": 649.3400268554688,
+    "AAPL": 341.42999267578125
   }
 }
