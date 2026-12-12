@@ -38,6 +38,13 @@
       "entry_price": 649.3400268554688,
       "entry_date": "2026-12-10",
       "tranche_count": 1
+    },
+    "NVDA": {
+      "ticker": "NVDA",
+      "shares": NaN,
+      "entry_price": 127.52999877929688,
+      "entry_date": "2026-12-11",
+      "tranche_count": 1
     }
   },
   "trades": [
@@ -191,6 +198,15 @@
       "action": "buy_1",
       "shares": NaN,
       "price": 649.3400268554688,
+      "cash_delta": NaN,
+      "fee": NaN
+    },
+    {
+      "date": "2026-12-11",
+      "ticker": "NVDA",
+      "action": "buy_1",
+      "shares": NaN,
+      "price": 127.52999877929688,
       "cash_delta": NaN,
       "fee": NaN
     }
@@ -467,14 +483,18 @@
     {
       "date": "2026-12-10",
       "equity": NaN
+    },
+    {
+      "date": "2026-12-11",
+      "equity": NaN
     }
   ],
   "last_known_prices": {
-    "TSLA": 347.8699951171875,
-    "MSFT": 441.6000061035156,
-    "GOOGL": 271.9800109863281,
-    "NVDA": 132.82000732421875,
-    "META": 649.3400268554688,
-    "AAPL": 341.42999267578125
+    "TSLA": 349.1700134277344,
+    "MSFT": 439.9100036621094,
+    "GOOGL": 268.8500061035156,
+    "NVDA": 127.52999877929688,
+    "META": 687.3400268554688,
+    "AAPL": 338.6499938964844
   }
 }
