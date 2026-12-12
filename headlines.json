@@ -1,0 +1,598 @@
+{
+ "generated_at": "2026-12-12T11:00:33Z",
+ "macro": [
+  {
+   "id": "168afc8c6bba",
+   "time": "2026-12-12T03:33:33Z",
+   "source": "TIKR",
+   "title": "“Today’s Price Has Very Little to Do With Our Capital Plans”, Says Chevron’s CEO. Oil Just Hit Its Lowest Since August",
+   "link": "https://www.tikr.com/blog/todays-price-has-very-little-to-do-with-our-capital-plans-says-chevrons-ceo-oil-just-hit-its-lowest-since-august?ref=yahoofinance&tlnk=yf-261212-fhvv3jw9",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "\"오늘날의 가격은 우리 자본 계획 에 거의 상관 이 없다\"고 쉐브론의 CEO 는 말 한다. 석유는 8 월 이후 최저 수준을 찍었다",
+   "ko_v": 6
+  },
+  {
+   "id": "46147becd8bd",
+   "time": "2026-12-11T23:02:00Z",
+   "source": "The Wall Street Journal",
+   "title": "The WSJ Dollar Index Rises 0.46% This Week to 99.96",
+   "link": "https://www.wsj.com/finance/currencies/japan-might-tap-fed-facility-to-defend-yen-e9c942d6?siteid=yhoof2&yptr=yahoo",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "달러"
+   ],
+   "impact": "negative",
+   "importance": 2,
+   "title_ko": "WSJ 달러 지수는 이번 주 0.46% 상승하여 99.96",
+   "ko_v": 6
+  },
+  {
+   "id": "02ba92ca43b9",
+   "time": "2026-12-11T21:38:20Z",
+   "source": "AFP",
+   "title": "Wall Street stocks stage partial rebound after AI-led rout",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "AI"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "월가 주식은 인공지능으로 인한 파산 이후 부분적으로 회복 단계",
+   "ko_v": 6
+  },
+  {
+   "id": "2e28802ad4d7",
+   "time": "2026-12-11T21:20:38Z",
+   "source": "Reuters",
+   "title": "Dollar heads for eighth weekly gain versus euro on rate outlook",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/king-dollar-reigns-ai-trade-012753384.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "달러"
+   ],
+   "impact": "positive",
+   "importance": 2,
+   "title_ko": "금전적 전망에 대한 달러의 8번째 주간 이익과 유로",
+   "ko_v": 6
+  },
+  {
+   "id": "64b91d7e9975",
+   "time": "2026-12-11T21:08:09Z",
+   "source": "Barchart",
+   "title": "Dollar Fades As T-note Yields Drop on Oil Plunge",
+   "link": "https://www.barchart.com/story/news/9249875/dollar-fades-as-t-note-yields-drop-on-oil-plunge",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가",
+    "채권",
+    "달러"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "석유 침몰에 따라 T 지폐 수익률이 떨어지면서 달러가 사라진다",
+   "ko_v": 6
+  },
+  {
+   "id": "6ae70490166d",
+   "time": "2026-12-11T20:41:28Z",
+   "source": "Yahoo Finance",
+   "title": "Fed's Waller: FOMC locked in hawkish signal for January hike, matching a half-point move",
+   "link": "https://finance.yahoo.com/economy/policy/article/feds-waller-fomc-locked-in-hawkish-signal-for-january-hike-matching-a-half-point-move-204128023.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "연준"
+   ],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "FOMC는 1월 상승을 위한 호랑이 신호를 잠겨두고 있어 반점 이동과 일치한다",
+   "ko_v": 6
+  },
+  {
+   "id": "63e8898f73af",
+   "time": "2026-12-11T19:24:01Z",
+   "source": "Investor's Business Daily",
+   "title": "Gold Stock Agnico Eagle Mines Holds Profit Prospects In A Short Strangle",
+   "link": "https://www.investors.com/research/options/gold-stock-agnico-eagle-mines-aem-options-commodities-markets-trading-strategy/?src=A00220&yptr=yahoo",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "실적"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "금 증권 아그니코 이글 광산은 실적 전망을 짧게 수 있다",
+   "ko_v": 6
+  },
+  {
+   "id": "166aec3228dc",
+   "time": "2026-12-11T19:00:00Z",
+   "source": "SEC",
+   "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 과중을 줄이고 증권 대출, 단기 포지션에 대한 보고를 편리화하기 위한 개정안을 제안한다",
+   "ko_v": 6
+  },
+  {
+   "id": "a0deb97127b5",
+   "time": "2026-12-11T18:32:31Z",
+   "source": "Yahoo Finance",
+   "title": "Airline stocks surge as oil prices fall to lowest point since August",
+   "link": "https://finance.yahoo.com/markets/stocks/article/airline-stocks-surge-as-oil-prices-fall-to-lowest-point-since-august-183231062.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "8월 이후 석유 가격이 가장 낮은 수준으로 떨어지면서 항공사 주가가 급증했다",
+   "ko_v": 6
+  },
+  {
+   "id": "096316da73da",
+   "time": "2026-12-11T17:39:07Z",
+   "source": "SEC",
+   "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 투자자 자문위원회 회원 자격을 취득하고 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "be5b53c548d2",
+   "time": "2026-12-11T17:20:32Z",
+   "source": "Trefis",
+   "title": "Prices Fell 0.1% In November. Gasoline Did All Of It. Here's What Stocks Did The Last 6 Times",
+   "link": "https://www.trefis.com/stock/spy/articles/633669/prices-fell-0-1-in-november-gasoline-did-all-of-it-here-s-what-stocks-did-the-last-6-times/2026-12-11",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "11월에 가격이 0.1% 떨어졌습니다. 가솔린이 모든 것을 했습니다. 여기 주식들이 지난 6번 동안",
+   "ko_v": 6
+  },
+  {
+   "id": "67413a3bfe4d",
+   "time": "2026-12-11T16:18:00Z",
+   "source": "SEC",
+   "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 스티븐 D. 라톤을 PCAOB에 대한 두 번째 임기로 임명",
+   "ko_v": 6
+  },
+  {
+   "id": "01c36127aa96",
+   "time": "2026-12-11T15:42:28Z",
+   "source": "USA TODAY",
+   "title": "Texas buys nearly $500 million in gold, citing distrust of US dollar",
+   "link": "https://www.usatoday.com/story/news/state/texas/2026/12/11/texas-buys-gold-500-million-gold-bars-us-dollar-distrust-state-gold-reserve/93189153007/",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "달러"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "텍사스는 미국 달러에 대한 불신을 이유로 거의 5억 달러를 금으로 구입했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "73cb55875cfe",
+   "time": "2026-12-11T15:39:01Z",
+   "source": "Barchart",
+   "title": "Make This 1 Trade Now as the Federal Reserve Remains Hawkish",
+   "link": "https://www.barchart.com/story/news/9245207/make-this-1-trade-now-as-the-federal-reserve-remains-hawkish",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "연준"
+   ],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "연준은 호킹이 되어있기 때문에",
+   "ko_v": 6
+  },
+  {
+   "id": "c172dba25d7f",
+   "time": "2026-12-11T15:20:46Z",
+   "source": "SEC",
+   "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 자본 조달 역동성에 대한 직원 보고서를 발표했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "fdcf96bd991d",
+   "time": "2026-12-11T15:03:37Z",
+   "source": "decrypt",
+   "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+   "link": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "연준",
+    "달러",
+    "크립토"
+   ],
+   "impact": "negative",
+   "importance": 2,
+   "title_ko": "비트코인이 46만 달러 이하로 하락하면서 달러 강점과 FED 금리가 크립토에 영향을 미반도체니다",
+   "ko_v": 6
+  },
+  {
+   "id": "8db49680ba77",
+   "time": "2026-12-11T14:06:13Z",
+   "source": "MT Newswires",
+   "title": "Exchange-Traded Funds Mixed, Equity Futures Higher Pre-Bell Friday as Oil Prices Fall",
+   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-mixed-equity-140613996.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "ETFs Mixed, 주식 지표 선물 개봉 벨 이전에 더 높은 금요일 석유 가격 하락",
+   "ko_v": 6
+  },
+  {
+   "id": "60dac7a8361c",
+   "time": "2026-12-11T14:05:24Z",
+   "source": "Trefis",
+   "title": "Why The Fed Said No To Trump: In The Nixon Era, $1M In Stocks Fell To $532,000 After Inflation",
+   "link": "https://www.trefis.com/stock/spy/articles/633675/why-the-fed-said-no-to-trump-under-nixon-1m-in-stocks-fell-to-532-000/2026-12-11",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "연준",
+    "물가"
+   ],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "왜 연준은 트럼프에게 거절했는가: 닉슨 시대, 인플레이션 이후 100만 달러의 주가가 532,000달러로 떨어졌다",
+   "ko_v": 6
+  },
+  {
+   "id": "8f157fac821e",
+   "time": "2026-12-10T14:57:00Z",
+   "source": "SEC",
+   "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 투자 자문자, 브로커- 딜러 및 기타 등록자의 오프 채널 통신을 관리하고 해결하기 위한 수정안을 제안합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "31f413d0a6b7",
+   "time": "2026-12-09T16:50:20Z",
+   "source": "Barchart",
+   "title": "Trump’s ‘Human Printer’ Tries to Prompt the Fed Money Printer Ahead of Today’s Rate Decision. The Market Says It Won’t Work.",
+   "link": "https://www.barchart.com/story/news/9210232/trumps-human-printer-tries-to-prompt-the-fed-money-printer-ahead-of-todays-rate-decision-the-market-says-it-wont-work",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "연준"
+   ],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "트럼프의 '인적 프린터'는 이날 요금 결정에 앞서 연준의 돈 인쇄기를 추진하려고 시도하고 있습니다. 시장은 작동하지 않을 것이라고 말합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "995d5e7ba568",
+   "time": "2026-12-08T14:06:33Z",
+   "source": "SEC",
+   "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "크립토"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 암호화폐 자산에 대한 브로커- 딜러 금융 책임 요구 사항 개정안을 제안합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "80bad8fbdf53",
+   "time": "2026-12-08T12:10:05Z",
+   "source": "SEC",
+   "title": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 미국 투자자와 시장을 보호하기 위해 계속되고 있는 국경을 넘는 노력에 26명의 개인과 8개의 외국 및 미국에 본사를 둔 단체를 부과합니다",
+   "ko_v": 6
+  }
+ ],
+ "company": [
+  {
+   "id": "12206dfeda8c",
+   "time": "2026-12-12T09:51:00Z",
+   "source": "TIKR",
+   "title": "Tesla Has “Relatively Flat Revenues, Declining Free Cash Flow,” per a Top VC. Optimus and Cybercab Have to Fix That",
+   "link": "https://www.tikr.com/blog/tesla-has-relatively-flat-revenues-declining-free-cash-flow-per-a-top-vc-optimus-and-cybercab-have-to-fix-that?ref=yahoofinance&tlnk=yf-261212-478f8pg2",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [
+    "실적"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "테슬라는 최고 영업자 1명당 \" 상대적으로 평평한 실적, 무료 현금 유출 감소\"",
+   "ko_v": 6
+  },
+  {
+   "id": "d9a687b5e9d4",
+   "time": "2026-12-12T05:57:57Z",
+   "source": "Stocktwits",
+   "title": "Dan Ives Stock Picks 2027: Tech Bull Picks AMZN, MSFT, GOOGL And AAPL As AI Winners For 2027 — Says Nvidia Fears Are Creating A 'Perfect Storm' For AI Stocks",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-stock-picks-2027-amzn-msft-googl-aapl-nvidia-fears-ai-stocks/cN5qE9SR9zI",
+   "kind": "company",
+   "tickers": [
+    "AAPL",
+    "AMZN",
+    "GOOGL",
+    "MSFT"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "댄 이브스 주식 선발 2027: 테크불은 AMZN, MSFT, GOOGL 및 AAPL를 2027년 인공지능 수상자로 선정하고 엔비디아는 AI 주식에 대한 '완벽한 폭풍'을 만들고 있다고 말한다",
+   "ko_v": 6
+  },
+  {
+   "id": "971805d079db",
+   "time": "2026-12-12T04:33:00Z",
+   "source": "TheStreet",
+   "title": "Palantir CEO names two strongest AI stocks as Nvidia stock tumbles",
+   "link": "https://www.thestreet.com/investing/stocks/karp-two-strongest-ai-stocks-palantir-anthropic-nvidia-tumbles",
+   "kind": "company",
+   "tickers": [
+    "PLTR"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "팔란티어 CEO가 엔비디아 주가 하락으로 가장 강력한 AI 주식을 선정",
+   "ko_v": 6
+  },
+  {
+   "id": "8a54adb70b20",
+   "time": "2026-12-12T04:30:05Z",
+   "source": "Benzinga",
+   "title": "Ross Gerber Praises Rivian’s Anthropic Claude Integration, Takes a Swipe at Tesla: ‘Love the Direction’",
+   "link": "https://finance.yahoo.com/technology/ai/articles/ross-gerber-praises-rivian-anthropic-043005349.html",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "로스 게버는 리비안의 앤트로픽 클로드 통합을 칭찬하고 테슬라에서 스라이프를 취한다: '디렉션을 사랑하라'",
+   "ko_v": 6
+  },
+  {
+   "id": "00d75859bcd8",
+   "time": "2026-12-12T04:19:33Z",
+   "source": "TIKR",
+   "title": "Bad News: Memory Prices Are “Up About 350% in a Year,” per CNBC. Apple’s CFO Pins Most of Its Margin Pressure on It",
+   "link": "https://www.tikr.com/blog/bad-news-memory-prices-are-up-about-350-in-a-year-per-cnbc-apples-cfo-pins-most-of-its-margin-pressure-on-it?ref=yahoofinance&tlnk=yf-261212-r3cmxr5q",
+   "kind": "company",
+   "tickers": [
+    "AAPL"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "나쁜 소식: CNBC에 따르면 메모리 가격은 \"한 해 동안 약 350% 증가했다\". 애플의 CFO는 대부분의 마진 압력을 그것에 습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "b57c05268d6b",
+   "time": "2026-12-12T03:15:14Z",
+   "source": "TIKR",
+   "title": "Alphabet Will “Do Well if AI Decelerates” Too, per Gil Luria. Its Negative Free Cash Flow Explains Why",
+   "link": "https://www.tikr.com/blog/alphabet-will-do-well-if-ai-decelerates-too-per-gil-luria-its-negative-free-cash-flow-explains-why?ref=yahoofinance&tlnk=yf-261212-h66j28jf",
+   "kind": "company",
+   "tickers": [
+    "GOOGL"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "알파벳도 \"AI가 느려지면 잘 될 것\"이라고 Gil Luria에 따르면",
+   "ko_v": 6
+  },
+  {
+   "id": "e59092e374d2",
+   "time": "2026-12-12T03:04:50Z",
+   "source": "TIKR",
+   "title": "“Proprietary Equals Lock-In, Which Equals Super Expensive,” Says Broadcom. Warning for Nvidia’s NVLink",
+   "link": "https://www.tikr.com/blog/proprietary-equals-lock-in-which-equals-super-expensive-says-broadcom-warning-for-nvidias-nvlink?ref=yahoofinance&tlnk=yf-261212-g4wqrjw5",
+   "kind": "company",
+   "tickers": [
+    "AVGO"
+   ],
+   "topics": [],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "브로드컴은 엔비디아의 NVLink에 대한 경고",
+   "ko_v": 6
+  },
+  {
+   "id": "582213333dac",
+   "time": "2026-12-12T01:37:00Z",
+   "source": "TheStreet",
+   "title": "Amazon's $5 delivery warning puts shoppers on alert",
+   "link": "https://www.thestreet.com/investing/amazons-5-dollar-delivery-warning",
+   "kind": "company",
+   "tickers": [
+    "AMZN"
+   ],
+   "topics": [],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "아마존의 5달러 배달 경고는 쇼핑객들을 경각심을 불러일으키고 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "715817da6c54",
+   "time": "2026-12-12T00:09:58Z",
+   "source": "Stocktwits",
+   "title": "Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform",
+   "link": "https://stocktwits.com/news-articles/markets/equity/zero-to-sixty-tesla-and-space-x-call-off-merger-rivian-unveils-uber-robotaxi-with-lost-item-cameras-and-lucid-details-sub-50-000-platform/cN5pybFR9zT",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "Zero to Sixty: 테슬라와 스페이스X 합병을 취소, 리비안은 우버 로보타کسی를 공개했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "00109ce7699e",
+   "time": "2026-12-11T23:52:32Z",
+   "source": "Investor's Business Daily",
+   "title": "Dow Jones Futures: Market Damaged But Anthropic, Meta Strong; Oracle, Micron Earnings Due",
+   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-anthropic-meta-oracle-micron-earnings/?src=A00220&yptr=yahoo",
+   "kind": "company",
+   "tickers": [
+    "META"
+   ],
+   "topics": [
+    "실적"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "다우 존스 선물증권은: 시장이 손상되었으나 인트로픽, 메타 강; 오라클, 마이크론 실적 빚",
+   "ko_v": 6
+  },
+  {
+   "id": "bad6c9b4dcd4",
+   "time": "2026-12-11T23:50:33Z",
+   "source": "TIKR",
+   "title": "Opinion: 21x Earnings Would Put Alphabet Stock Back at $399. Its 5-Year Average Is 22x",
+   "link": "https://www.tikr.com/blog/opinion-21x-earnings-would-put-alphabet-stock-back-at-399-its-5-year-average-is-22x?ref=yahoofinance&tlnk=yf-261211-29p3jvq5",
+   "kind": "company",
+   "tickers": [
+    "GOOGL"
+   ],
+   "topics": [
+    "실적"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "의견: 21배의 실적은 알파벳 주식을 399달러로 되돌릴 수 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "9539fb1825f2",
+   "time": "2026-12-11T23:34:33Z",
+   "source": "TheStreet",
+   "title": "Elon Musk says U.S. debt crisis is \"already here.\" Bitcoin miners feel the heat",
+   "link": "https://www.thestreet.com/crypto/markets/elon-musk-says-u-s-debt-crisis-is-already-here-bitcoin-miners-feel-the-heat",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [
+    "크립토"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "엘론 머스크는 미국 채권 위기가 \" 이미 여기 있다\"고 말했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "065c7ef1a8f2",
+   "time": "2026-12-11T21:35:39Z",
+   "source": "TIKR",
+   "title": "Shopify Soars 10% on JPMorgan’s Top 2027 Pick as Meta’s Muse Tops EU App Charts",
+   "link": "https://www.tikr.com/blog/shopify-soars-10-on-jpmorgans-top-2027-pick-as-metas-muse-tops-eu-app-charts?ref=yahoofinance&tlnk=yf-261211-8cv6r46x",
+   "kind": "company",
+   "tickers": [
+    "META"
+   ],
+   "topics": [],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "Shopify는 JP모건의 Top 2027 선택으로 10% 상승하고 메타의 Muse Tops EU 앱 차트",
+   "ko_v": 6
+  },
+  {
+   "id": "c737ef3c584e",
+   "time": "2026-12-11T21:16:00Z",
+   "source": "Barrons.com",
+   "title": "Meta Unveils AI That Decodes Brain Scans. Is This Neuroscience’s ChatGPT Moment?",
+   "link": "https://www.barrons.com/articles/meta-ai-brain-scans-neuroscience-video-293fd2c6?siteid=yhoof2&yptr=yahoo",
+   "kind": "company",
+   "tickers": [
+    "META"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "메타는 뇌 스캔을 해독하는 인공지능을 공개했습니다",
+   "ko_v": 6
+  }
+ ],
+ "errors": [
+  "미 노동통계국: 403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+ ]
+}
