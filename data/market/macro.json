@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T02:32:49+00:00",
+ "generated_at": "2026-12-18T01:34:09+00:00",
  "as_of": "2026-12-16",
  "strip": [
   {
@@ -21,71 +21,71 @@
   {
    "ticker": "^TNX",
    "label": "미 10년물 금리",
-   "last": 4.895,
-   "change": 5.6,
+   "last": 4.971,
+   "change": 7.6,
    "unit": "bp",
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "DX-Y.NYB",
    "label": "달러인덱스",
-   "last": 106.458,
-   "change": 0.7,
+   "last": 105.951,
+   "change": -0.63,
    "unit": "pct",
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "CL=F",
    "label": "WTI 원유",
-   "last": 79.42,
-   "change": 4.39,
+   "last": 80.4,
+   "change": 2.63,
    "unit": "pct",
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "GC=F",
    "label": "금",
-   "last": 3700.1001,
-   "change": -1.02,
+   "last": 3724.5,
+   "change": 2.36,
    "unit": "pct",
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "BTC-USD",
    "label": "비트코인",
-   "last": 44751.0312,
-   "change": 1.17,
+   "last": 45343.2383,
+   "change": 3.08,
    "unit": "pct",
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   },
   {
    "ticker": "^VIX",
    "label": "VIX",
-   "last": 23.77,
-   "change": -6.42,
+   "last": 20.38,
+   "change": -14.26,
    "unit": "pct",
-   "as_of": "2026-12-16"
+   "as_of": "2026-12-17"
   }
  ],
  "volatility": {
-  "vix": 23.770000457763672,
-  "vix3m": 24.510000228881836,
-  "vix9d": 23.25,
-  "vvix": 99.88999938964844,
-  "vxn": 30.5,
-  "vxn_pctile_1y": 0.897,
-  "term_ratio": 0.97,
-  "term_label": "flat",
+  "vix": 20.3799991607666,
+  "vix3m": 22.010000228881836,
+  "vix9d": 19.479999542236328,
+  "vvix": 92.98999786376953,
+  "vxn": 27.110000610351562,
+  "vxn_pctile_1y": 0.69,
+  "term_ratio": 0.926,
+  "term_label": "contango",
   "qqq_realized_vol_20d": 41.69,
-  "vol_premium": -11.19
+  "vol_premium": -14.58
  },
  "rates": {
-  "tips10": 2.77,
-  "tips10_as_of": "2026-12-15",
-  "tips10_change_20d_bp": -15.0,
-  "tips10_pctile_1y": 0.853,
-  "breakeven10": 2.09,
-  "corr_qqq_vs_real_rate_60d": 0.34
+  "tips10": 2.81,
+  "tips10_as_of": "2026-12-16",
+  "tips10_change_20d_bp": -8.0,
+  "tips10_pctile_1y": 0.897,
+  "breakeven10": 2.13,
+  "corr_qqq_vs_real_rate_60d": 0.35
  },
  "indices": {
   "curves_6m": {
@@ -1629,48 +1629,44 @@
   "median_return_20d": -5.15
  },
  "fear_greed": {
-  "as_of": "2026-12-16",
-  "score": 12.0,
-  "label": "extreme_fear",
-  "week_ago": 19.2,
-  "month_ago": 11.3,
+  "as_of": "2026-12-17",
+  "score": 42.9,
+  "label": "fear",
+  "week_ago": 5.3,
+  "month_ago": 8.1,
   "components": [
    {
     "key": "momentum",
     "label": "주가 모멘텀 (S&P 500 vs 125일 평균)",
-    "score": 1.2
+    "score": null
    },
    {
     "key": "breadth",
     "label": "시장 폭 (50일선 위 종목 비율)",
-    "score": 15.8
+    "score": null
    },
    {
     "key": "volatility",
     "label": "변동성 (VIX vs 50일 평균)",
-    "score": 27.4
+    "score": 57.1
    },
    {
     "key": "term",
     "label": "변동성 기간구조 (VIX ÷ VIX3M)",
-    "score": 16.7
+    "score": 28.6
    },
    {
     "key": "safe_haven",
     "label": "안전자산 수요 (주식 − 장기채 20일)",
-    "score": 4.8
+    "score": null
    },
    {
     "key": "junk",
     "label": "정크본드 수요 (하이일드 − 투자등급 20일)",
-    "score": 6.3
+    "score": null
    }
   ],
   "history": [
-   {
-    "d": "2026-07-01",
-    "v": 45.6
-   },
    {
     "d": "2026-07-02",
     "v": 47.9
@@ -2146,6 +2142,10 @@
    {
     "d": "2026-12-16",
     "v": 12.0
+   },
+   {
+    "d": "2026-12-17",
+    "v": 42.9
    }
   ]
  }
