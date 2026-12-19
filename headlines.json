@@ -1,0 +1,684 @@
+{
+ "generated_at": "2026-12-19T10:41:40Z",
+ "macro": [
+  {
+   "id": "1b630c209f40",
+   "time": "2026-12-19T07:06:51Z",
+   "source": "Investing.com",
+   "title": "Iran war threatens Gulf recovery as U.S. tightens oil sanctions",
+   "link": "https://finance.yahoo.com/energy/articles/iran-war-threatens-gulf-recovery-070651524.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가",
+    "지정학"
+   ],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "이란 전쟁은 미국이 석유 제재를 강화함에 따라 걸프 회복을 위협합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "9406b6b0118f",
+   "time": "2026-12-19T01:02:35Z",
+   "source": "Stocktwits",
+   "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "AI"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "미국 주식 지표가 AI 무역, ANT, BB, MSFT, NKE에 중점으로 회복되는 가운데 주말 최고",
+   "ko_v": 6
+  },
+  {
+   "id": "6e16bb9ea2bd",
+   "time": "2026-12-19T00:18:36Z",
+   "source": "Stocktwits",
+   "title": "The Weekly Bond Spread: AI Rebound Hits Treasuries As Dollar Extends Win Streak To Eight Weeks",
+   "link": "https://stocktwits.com/news-articles/markets/equity/the-weekly-bond-spread-ai-rebound-hits-treasuries-as-dollar-extends-win-streak-to-eight-weeks/cNdIO9RRa5u",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "AI",
+    "채권",
+    "달러"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "주간 채권 스프레드: 인공지능은 달러가 8주까지 승부차기를 늘리면서 재무 증가를 회복합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "ccda17d5a5b6",
+   "time": "2026-12-19T00:17:00Z",
+   "source": "TheStreet",
+   "title": "Goldman Sachs warns 2027 oil prices face stubborn $7 gap",
+   "link": "https://www.thestreet.com/latest-news/goldman-sachs-7-dollar-catch-2027-oil-price-targets",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가"
+   ],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "골드만삭스는 2027년 석유 가격이 7달러의 격차에 직면할 것이라고 경고했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "a2bd6ce8f682",
+   "time": "2026-12-18T23:54:00Z",
+   "source": "CryptoProwl",
+   "title": "Weekly Wrap: Bitcoin Posts Another Losing Week",
+   "link": "https://www.cryptoprowl.com/releases/weekly-wrap-bitcoin-posts-another-losing-week-8458",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "크립토"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "주간 종합: 비트코인 게시물",
+   "ko_v": 6
+  },
+  {
+   "id": "bbd9e71e3ff1",
+   "time": "2026-12-18T22:36:00Z",
+   "source": "The Wall Street Journal",
+   "title": "WSJ Dollar Index Rises 0.69% This Week to 100.65",
+   "link": "https://www.wsj.com/finance/currencies/yen-consolidates-ahead-of-bojs-rate-decision-5fe5dadf?siteid=yhoof2&yptr=yahoo",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "달러"
+   ],
+   "impact": "negative",
+   "importance": 2,
+   "title_ko": "WSJ 달러 지수는 이번 주 0.69% 상승하여 100.65",
+   "ko_v": 6
+  },
+  {
+   "id": "92b3a2ef38a4",
+   "time": "2026-12-18T21:32:09Z",
+   "source": "Pitchbook",
+   "title": "Q4 US HY Wrap: Influx of AI, M&A/LBO bonds stokes sluggish market",
+   "link": "https://pitchbook.com/news/articles/q4-us-hy-wrap-influx-of-ai-m-a-lbo-bonds-stokes-sluggish-market",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "AI",
+    "채권"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "Q4 US HY Wrap: AI, M&A/LBO 채권의 유입은 시장의 침체기를 유발한다",
+   "ko_v": 6
+  },
+  {
+   "id": "2f7611285ea3",
+   "time": "2026-12-18T21:20:09Z",
+   "source": "Investing.com",
+   "title": "Fed, ECB, BoE and BoJ decisions shape global rate outlook for 2027",
+   "link": "https://finance.yahoo.com/economy/policy/articles/fed-ecb-boe-boj-decisions-212009271.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "연준"
+   ],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "FED, ECB, BoE 및 BoJ의 결정은 2027년 전 세계 금리 전망에 영향을 미반도체니다",
+   "ko_v": 6
+  },
+  {
+   "id": "7706ca720bad",
+   "time": "2026-12-18T21:16:21Z",
+   "source": "MT Newswires",
+   "title": "US Equity Indexes Rise This Week as Santa Rally in Big Tech Defies Higher Treasury Yields, Dollar's 21-Month High",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-rise-week-211621976.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "채권",
+    "달러"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "미국 주식 지수는 이번 주에 상승하고 있습니다. 빅 테크에서 산타 릴리가 높은 국채 금리를 견제하면서, 달러가 21개월의 최고치를 기록했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "3bca96167bb5",
+   "time": "2026-12-18T21:12:39Z",
+   "source": "SEC",
+   "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "규제"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 규제 NMS 규칙 611 및 610를 취소합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "e0702612e301",
+   "time": "2026-12-18T21:02:40Z",
+   "source": "Investing.com",
+   "title": "Canadian yields rise, set for weekly gains as traders move into stocks from bonds",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/canadian-yields-rise-set-weekly-210240654.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "채권"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "캐나다의 수익률이 상승하고, 거래자들이 채권에서 주식으로 이동함에 따라 매주 증가할 예정입니다",
+   "ko_v": 6
+  },
+  {
+   "id": "b486d3793d3f",
+   "time": "2026-12-18T20:48:14Z",
+   "source": "Investing.com",
+   "title": "Loonie rises on better-than-expected retail sales, but set for a weekly loss",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/loonie-rises-better-expected-retail-204814990.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "성장"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "캐나다 달러가 예상보다 더 좋은 소매 판매로 상승했지만 주간 손실을 기록했다",
+   "ko_v": 6
+  },
+  {
+   "id": "4645937e6158",
+   "time": "2026-12-18T20:33:47Z",
+   "source": "Barchart",
+   "title": "Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments",
+   "link": "https://www.barchart.com/story/news/9355507/dollar-finishes-higher-and-gold-slides-on-hawkish-fed-comments",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "연준",
+    "달러"
+   ],
+   "impact": "negative",
+   "importance": 2,
+   "title_ko": "호크시스 페드 코멘트에서 달러가 상승하고 금이 슬라이드를 끝내고 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "45ce95750d2f",
+   "time": "2026-12-18T13:50:00Z",
+   "source": "SEC",
+   "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 업데이트 된 시장 통계를 발표하고, IPO 및 후속 제공에서 얻은 실적 증가세를 강조합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "681f010cc307",
+   "time": "2026-12-16T14:30:24Z",
+   "source": "SEC",
+   "title": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-134-sec-charges-investment-adviser-rtw-repeat-beneficial-ownership-reporting-violations-during-contested",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 투자 고문 RTW에게 경쟁된 이사 선거 기간 동안 실질적 소유권 위반을 신고하는 혐의를 부과했다",
+   "ko_v": 6
+  },
+  {
+   "id": "c6966d34c529",
+   "time": "2026-12-15T18:00:14Z",
+   "source": "SEC",
+   "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+   "link": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "SEC는 CFTC, FINRA 및 NFA와의 시험 정상회담을 개최합니다",
+   "ko_v": 6
+  }
+ ],
+ "company": [
+  {
+   "id": "c8cb02a33b56",
+   "time": "2026-12-19T05:19:17Z",
+   "source": "TIKR",
+   "title": "Citi Cut Its Microsoft Target, but Still Sees 44% Upside. Here’s How",
+   "link": "https://www.tikr.com/blog/citi-cut-its-microsoft-target-but-still-sees-44-upside-heres-how?ref=yahoofinance&tlnk=yf-261219-hpx46fxr",
+   "kind": "company",
+   "tickers": [
+    "MSFT"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "시티는 마이크로소프트의 타겟을 깎았지만 여전히 44% 상승세를 보이고 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "fa4c23c99023",
+   "time": "2026-12-19T04:30:04Z",
+   "source": "Benzinga",
+   "title": "‘Not True’: Elon Musk Shuts Down Report of SpaceX-Broadcom AI Chip Deal",
+   "link": "https://finance.yahoo.com/technology/ai/articles/not-true-elon-musk-shuts-043004049.html",
+   "kind": "company",
+   "tickers": [
+    "AVGO"
+   ],
+   "topics": [
+    "AI",
+    "반도체"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "'진짜가 아닙니다': 엘론 머스크는 스페이스X-브로드컴 인공지능 반도체 거래 보고서를 종료했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "8fbd8c64adc1",
+   "time": "2026-12-19T04:17:00Z",
+   "source": "TheStreet",
+   "title": "Elon Musk's $500 million Nvidia chip claim still hangs over Tesla",
+   "link": "https://www.thestreet.com/investing/stocks/elon-musk-500-million-nvidia-chip-claim-still-hangs-over-tesla",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [
+    "반도체"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "엘론 머스크의 5억 달러 엔비디아 반도체 주장은 여전히 테슬라에 달려 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "501838f561dc",
+   "time": "2026-12-19T02:49:45Z",
+   "source": "Investor's Business Daily",
+   "title": "Dow Jones Futures: Market Has Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
+   "link": "https://www.investors.com/market-trend/stock-market-today/dow-jones-futures-crowdstrike-tesla-spacex-stock-17-buys/?src=A00220&yptr=yahoo",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "다우 존스 선물증권: 시장은 2025년 4월 이후 3일 동안 가장 좋은 점; 크라우드스트라이크, 테슬라, 스페이스X 17개 구매 중",
+   "ko_v": 6
+  },
+  {
+   "id": "300c74cc46f9",
+   "time": "2026-12-19T02:00:00Z",
+   "source": "The Wall Street Journal",
+   "title": "Will These Glasses Help Amazon Deliver Your Packages Faster?",
+   "link": "https://www.wsj.com/tech/amazon-smart-glasses-delivery-packages-christmas-748b00e1?siteid=yhoof2&yptr=yahoo",
+   "kind": "company",
+   "tickers": [
+    "AMZN"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "이 안경은 아마존 에게 더 빨리 짐을 배달 하는 데 도움 이 될 것 인가?",
+   "ko_v": 6
+  },
+  {
+   "id": "d1dfbc733ef6",
+   "time": "2026-12-19T01:30:06Z",
+   "source": "Benzinga",
+   "title": "‘Own SpaceX’: Jim Cramer Says SPCX Stock Is His Top 10-Year Pick, Calls It an ‘Amazing Company’ and CEO Elon Musk a ‘Visionary’",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/own-spacex-jim-cramer-says-013006262.html",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "'자신의 스페이스X': 짐 크레이머는 SPCX 주가가 그의 10년 최우선 선택이라고 말하며, 그것을 '이상한 회사'라고 부르며 CEO 엘론 머스크가 '비전리'",
+   "ko_v": 6
+  },
+  {
+   "id": "9406b6b0118f",
+   "time": "2026-12-19T01:02:35Z",
+   "source": "Stocktwits",
+   "title": "US Stock Indices End Week Higher Amid Rebound In AI Trade— ANT, BB, MSFT, NKE In Focus",
+   "link": "https://stocktwits.com/news-articles/markets/equity/us-stock-indices-end-week-higher-amid-rebound-in-ai-trade-ant-bb-msft-nke-in-focus/cNdIQ0SRa5v",
+   "kind": "company",
+   "tickers": [
+    "MSFT"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "미국 주식 지표가 AI 무역, ANT, BB, MSFT, NKE에 중점으로 회복되는 가운데 주말 최고",
+   "ko_v": 6
+  },
+  {
+   "id": "31dfa974ee0e",
+   "time": "2026-12-19T00:00:06Z",
+   "source": "Axios Media",
+   "title": "Meta's AI ambitions circle back to advertising",
+   "link": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-media",
+   "kind": "company",
+   "tickers": [
+    "META"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "메타의 인공지능 야망은 광고로 돌아갑니다",
+   "ko_v": 6
+  },
+  {
+   "id": "54a654e40b24",
+   "time": "2026-12-18T23:30:08Z",
+   "source": "Benzinga",
+   "title": "Elon Musk No Longer a Trillionaire, but Worth More Than Jeff Bezos, Mark Zuckerberg, Larry Page and Jensen Huang Combined",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-no-longer-trillionaire-233008016.html",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "엘론 머스크는 더 이상 억만장자가 아니라, 제프 베조스, 마크 저커버그, 래리 페이지와 여센 허랑보다 가치가 높습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "945f4f1c68ea",
+   "time": "2026-12-18T22:34:04Z",
+   "source": "Stocktwits",
+   "title": "TSLA Recovers Bulk Of Losses From SpaceX Merger Talk Collapse This Week: Seaport Still Sees Near 23% Upside",
+   "link": "https://stocktwits.com/news-articles/markets/equity/tsla-recovers-bulk-of-losses-from-space-x-merger-talk-collapse-this-week-seaport-still-sees-near-23-upside/cNd3RroRa5s",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "TSLA는 이번 주 스페이스X 합병 사고로 인한 손실의 대부분을 회복했다: 해운항은 여전히 23% 가까이 상승세를 보이고 있다",
+   "ko_v": 6
+  },
+  {
+   "id": "30e5856727eb",
+   "time": "2026-12-18T22:34:00Z",
+   "source": "Barrons.com",
+   "title": "Apple and 4 More Stocks Get Analyst Attention",
+   "link": "https://www.barrons.com/articles/apple-and-4-more-stocks-get-analyst-attention-c47b1426?siteid=yhoof2&yptr=yahoo",
+   "kind": "company",
+   "tickers": [
+    "AAPL"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "애플과 4개의 더 많은 주가가 분석가의 주목을 받습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "a8ac1df91d94",
+   "time": "2026-12-18T22:14:00Z",
+   "source": "Barrons.com",
+   "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
+   "link": "https://www.barrons.com/articles/stock-movers-3e361d68?siteid=yhoof2&yptr=yahoo",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "마이크론, 샌디스크, 엔비디아, 크라우드스트라이크, 테슬라 및 오늘날의 시장을 설명하는 다른 주식",
+   "ko_v": 6
+  },
+  {
+   "id": "e1428b747377",
+   "time": "2026-12-18T21:50:22Z",
+   "source": "TIKR",
+   "title": "Nvidia’s Pricing Power Is “Shrinking Before Our Eyes,” Investors Expect. AMD and Broadcom Get the Opening",
+   "link": "https://www.tikr.com/blog/nvidias-pricing-power-is-shrinking-before-our-eyes-investors-expect-amd-and-broadcom-get-the-opening?ref=yahoofinance&tlnk=yf-261218-hfph6rrw",
+   "kind": "company",
+   "tickers": [
+    "AVGO"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "엔비디아의 가격 능력은 \"우리 눈앞에서 축소되고 있다\" 투자자들은 기대하고 있습니다. AMD와 브로드컴이 오픈을 얻습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "64e5f8763393",
+   "time": "2026-12-18T21:36:00Z",
+   "source": "TipRanks",
+   "title": "Palantir Stock (PLTR) Could Reach $200 and Beyond as AI Adoption Accelerates",
+   "link": "https://finance.yahoo.com/technology/ai/articles/palantir-stock-pltr-could-reach-213600324.html",
+   "kind": "company",
+   "tickers": [
+    "PLTR"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "팔란티어 주식은 인공지능 도입이 가속화됨에 따라 200달러 이상으로 도달할 수 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "7087061cf142",
+   "time": "2026-12-18T21:35:00Z",
+   "source": "Barrons.com",
+   "title": "Tesla Cybercab Crash Is a Trillion-Dollar Issue",
+   "link": "https://www.barrons.com/articles/tesla-stock-price-cybercab-crash-2a544026?siteid=yhoof2&yptr=yahoo",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [
+    "달러"
+   ],
+   "impact": "negative",
+   "importance": 2,
+   "title_ko": "테슬라 사이버카 사고는 수십조 달러의 문제입니다",
+   "ko_v": 6
+  },
+  {
+   "id": "989712566e9f",
+   "time": "2026-12-18T21:30:05Z",
+   "source": "Benzinga",
+   "title": "‘No, I Doubled the Position’: Charlie Munger’s Epic Response After Elon Musk Tried to Talk Him Out of BYD",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/no-doubled-position-charlie-munger-213005540.html",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "'아니, 나는 입장을 두 배로 했다': 엘론 머스크가 BYD에서 그를 구제하려고 시도한 후 찰리 거의 대대적인 반응",
+   "ko_v": 6
+  },
+  {
+   "id": "407e2543ce79",
+   "time": "2026-12-18T21:08:41Z",
+   "source": "Investor's Business Daily",
+   "title": "Microsoft Stock Named Top Large-Cap Pick For 2027",
+   "link": "https://www.investors.com/news/technology/microsoft-stock-named-top-large-cap-pick-for-2027/?src=A00220&yptr=yahoo",
+   "kind": "company",
+   "tickers": [
+    "MSFT"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "마이크로소프트 주식은 2027년 최고의 대형 캐피트 픽",
+   "ko_v": 6
+  },
+  {
+   "id": "d229e382d9f4",
+   "time": "2026-12-18T20:43:11Z",
+   "source": "TIKR",
+   "title": "“Where Is the Money?” Meta and Microsoft Need More Cash to Fund the AI Buildout",
+   "link": "https://www.tikr.com/blog/where-is-the-money-meta-and-microsoft-need-more-cash-to-fund-the-ai-buildout?ref=yahoofinance&tlnk=yf-261218-x5mw24x4",
+   "kind": "company",
+   "tickers": [
+    "META",
+    "MSFT"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "\"돈은 어디 있어?\" 메타와 마이크로소프트는 인공지능 구축을 위해 더 많은 현금이 필요합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "1923ea923fb2",
+   "time": "2026-12-18T20:10:57Z",
+   "source": "TIKR",
+   "title": "“Customers Own the Model, but Palantir Still Owns the Factory.” That Keeps Its Pricing Power Intact",
+   "link": "https://www.tikr.com/blog/customers-own-the-model-but-palantir-still-owns-the-factory-that-keeps-its-pricing-power-intact?ref=yahoofinance&tlnk=yf-261218-jmw9qmpj",
+   "kind": "company",
+   "tickers": [
+    "PLTR"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "\"고객이 모델을 소유하고 있지만 팔란티어는 여전히 공장을 소유한다\"",
+   "ko_v": 6
+  },
+  {
+   "id": "acd57303ed6f",
+   "time": "2026-12-18T19:50:51Z",
+   "source": "Trefis",
+   "title": "What Explains The Move In Broadcom Stock?",
+   "link": "https://www.trefis.com/stock/avgo/articles/636742/what-explains-the-move-in-broadcom-stock/2026-12-18",
+   "kind": "company",
+   "tickers": [
+    "AVGO"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "브로드컴 주식의 이동에 대한 설명은 무엇입니까?",
+   "ko_v": 6
+  },
+  {
+   "id": "b9ef99ef905a",
+   "time": "2026-12-18T19:41:02Z",
+   "source": "TIKR",
+   "title": "America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion",
+   "link": "https://www.tikr.com/blog/america-is-on-track-to-manufacture-40-50-of-its-advanced-chips-says-trumps-commerce-chief-tsmc-is-footing-288-billion?ref=yahoofinance&tlnk=yf-261218-c6cwqxwg",
+   "kind": "company",
+   "tickers": [
+    "TSM"
+   ],
+   "topics": [
+    "반도체"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "트럼프 상무장관은 \"미국은 첨단 반도체의 40-50%를 생산할 수 있는 길을 걷고 있다\". TSMC는 2,880억 달러를 투자하고 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "c7afc247822b",
+   "time": "2026-12-18T19:24:05Z",
+   "source": "TIKR",
+   "title": "18% Upside for Palantir? Mizuho Thinks So, and Here’s How",
+   "link": "https://www.tikr.com/blog/18-upside-for-palantir-mizuho-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261218-4q7qg44g",
+   "kind": "company",
+   "tickers": [
+    "PLTR"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "팔란티어 18% 상승? 미즈호는 그렇게 생각하며,",
+   "ko_v": 6
+  },
+  {
+   "id": "df2338d2d06a",
+   "time": "2026-12-18T18:13:07Z",
+   "source": "Yahoo Finance",
+   "title": "Letter raises questions about when Nvidia board decided to bring back Jensen Huang as CEO",
+   "link": "https://finance.yahoo.com/technology/article/letter-raises-questions-about-when-nvidia-board-decided-to-bring-back-jensen-huang-as-ceo-215251935.html",
+   "kind": "company",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "엔비디아 이사회는 젠센 후앙을 대표이사직으로 재구성하기로 결정한 시점에 대한 의문을 제기하고 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "feaa15de74d9",
+   "time": "2026-12-18T16:06:08Z",
+   "source": "Investor's Business Daily",
+   "title": "Is Palantir Headed For Another Massive Inning As Stock Breaks Out?",
+   "link": "https://www.investors.com/stock-lists/sector-leaders/palantir-earning-pltr-stock-breakout/?src=A00220&yptr=yahoo",
+   "kind": "company",
+   "tickers": [
+    "PLTR"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "팔란티어가 주식이 터지면서 또 다른 대규모 인닝을 앞두고 있습니까?",
+   "ko_v": 6
+  },
+  {
+   "id": "45b384c35f12",
+   "time": "2026-12-18T15:43:52Z",
+   "source": "Trefis",
+   "title": "What Explains The Move In Palantir Stock?",
+   "link": "https://www.trefis.com/stock/pltr/articles/636752/what-explains-the-move-in-palantir-stock/2026-12-18",
+   "kind": "company",
+   "tickers": [
+    "PLTR"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "팔란티어 주식 이동에 대한 설명은 무엇입니까?",
+   "ko_v": 6
+  }
+ ],
+ "errors": [
+  "미 노동통계국: 403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+ ]
+}
