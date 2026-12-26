@@ -1,0 +1,476 @@
+{
+ "generated_at": "2026-12-26T20:48:44Z",
+ "macro": [
+  {
+   "id": "17a633122154",
+   "time": "2026-12-26T18:20:15Z",
+   "source": "TIKR",
+   "title": "Better High-Yield Dividend Stock: Murphy Oil vs. Kraft Heinz",
+   "link": "https://www.tikr.com/blog/better-high-yield-dividend-stock-murphy-oil-vs-kraft-heinz?ref=yahoofinancedividend&tlnk=yf-261226-8wwjmhx9",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가",
+    "채권"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "더 나은 높은 수익률의 배당 주식: 머피 오일 vs. 크라프트 하인츠",
+   "ko_v": 6
+  },
+  {
+   "id": "4dc3d7f5f3c8",
+   "time": "2026-12-26T13:51:23Z",
+   "source": "IntelliNews",
+   "title": "Gulf war lifts Russia-China trade 33.4% to $271.8bn in 11M26, as Moscow's reliance on Beijing deepens",
+   "link": "http://www.intellinews.com/gulf-war-lifts-russia-china-trade-33-4-to-271-8bn-in-11m26-as-moscows-reliance-on-beijing-deepens/",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "미중",
+    "지정학"
+   ],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "걸프 전쟁은 11M26에서 러시아-중국 무역의 33.4%를 2,718억 달러로 끌어올리고, 모스크바가 베이징에 대한 의존도가 심화됨",
+   "ko_v": 6
+  },
+  {
+   "id": "340d0e6d99ab",
+   "time": "2026-12-26T13:06:37Z",
+   "source": "IntelliNews",
+   "title": "Iran can cover state payroll without oil, but broader spending gap points to money printing - FDD",
+   "link": "http://www.intellinews.com/iran-can-cover-state-payroll-without-oil-but-broader-spending-gap-points-to-money-printing-fdd/",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "고용",
+    "유가",
+    "지정학"
+   ],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "이란은 석유 없이 국가 급여를 충당할 수 있지만, 더 큰 지출 격차는 돈 인쇄로 이어진다 - FDD",
+   "ko_v": 6
+  },
+  {
+   "id": "0218867a97f9",
+   "time": "2026-12-26T13:06:34Z",
+   "source": "IntelliNews",
+   "title": "Turkey and Iraq agree oil-backed financing for $17bn Development Road",
+   "link": "http://www.intellinews.com/turkey-and-iraq-agree-oil-backed-financing-for-17bn-development-road/",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "터키와 이라크는 석유 지원을 받아 170억 달러 규모의 개발도로를 지원하기로 합의했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "53ce30669826",
+   "time": "2026-12-26T12:00:00Z",
+   "source": "Financial Post",
+   "title": "What’s driving oil markets and why you should care: FP Video explains",
+   "link": "https://financialpost.com/news/oil-markets-gas-prices-fp-video-explains/",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "석유 시장의 원동력이 무엇이며 왜 관심을 가져야 하는가: FP 비디오 설명",
+   "ko_v": 6
+  },
+  {
+   "id": "7f6f1b4fdff6",
+   "time": "2026-12-26T11:20:00Z",
+   "source": "InvestorsHub",
+   "title": "BTIG Identifies US Dollar and Real Yields as Potential Drivers of Further Precious Metals Gains",
+   "link": "https://investorshub.advfn.com/market-news/article/42230/btig-identifies-us-dollar-and-real-yields-as-potential-drivers-of-further-precious-metals-gains",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "채권",
+    "달러"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "BTIG는 미국 달러와 실제 수익률을 추가 귀금속 이익의 잠재적인 원동력으로 식별합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "602a0341a0e2",
+   "time": "2026-12-26T10:12:56Z",
+   "source": "CCN",
+   "title": "Peter Schiff Nearly Nailed Bitcoin’s 2026 Crash — Who Else Saw It Coming?",
+   "link": "https://www.ccn.com/news/crypto/bitcoins-crash-peter-schiff-within-december-low/",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "크립토"
+   ],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "피터 시프가 비트코인의 2026년 충돌을 거의 당했습니다. 누가 더 보고 있었을까요?",
+   "ko_v": 6
+  },
+  {
+   "id": "97654362edee",
+   "time": "2026-12-26T08:03:52Z",
+   "source": "Investing.com",
+   "title": "Citi’s 2027 USD/JPY forecast: Key rate drivers and currency targets",
+   "link": "https://finance.yahoo.com/markets/currencies/articles/citi-2027-usd-jpy-forecast-080352846.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "달러"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "시티의 2027 USD/JPY 예측: 주요 금리 동력 및 통화 목표",
+   "ko_v": 6
+  },
+  {
+   "id": "89d680980586",
+   "time": "2026-12-26T05:18:50Z",
+   "source": "Euronews",
+   "title": "The 'AI dollar' is crushing the euro. Could parity be next in 2027?",
+   "link": "https://www.euronews.com/2026/12/26/the-ai-dollar-is-crushing-the-euro-could-parity-be-next-in-2027",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "AI",
+    "달러"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "'AI 달러'는 유로를 압도하고 있습니다. 2027년에 평가는 다음 단계가 될 수 있을까요?",
+   "ko_v": 6
+  },
+  {
+   "id": "391936a74d4d",
+   "time": "2026-12-25T13:37:53Z",
+   "source": "TheStreet",
+   "title": "If you invested $1,000 in Bitcoin, gold last Christmas, here’s what it’s worth today",
+   "link": "https://www.thestreet.com/crypto/investing/if-you-invested-1000-in-bitcoin-gold-last-christmas-heres-what-its-worth-today",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "크립토"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "만약 여러분이 지난 크리스마스에 비트코인, 금에 1000달러를 투자했다면",
+   "ko_v": 6
+  },
+  {
+   "id": "d46a58fc596f",
+   "time": "2026-12-25T11:11:01Z",
+   "source": "International Business Times",
+   "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
+   "link": "https://www.ibtimes.com/savings-account-outperformed-bitcoin-gold-nvidia-2026-3811217",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "크립토"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "2026년에 저축 계좌에 10만 달러의 실적은 37달러밖에 되지 않습니다. 여전히 비트코인과 금, 그리고 몇몇 빅테크 주식을 이길 수 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "7ec58fbf4c12",
+   "time": "2026-12-25T04:34:03Z",
+   "source": "Associated Press",
+   "title": "Shares fall in Japan and China after US stocks finish a second straight winning week",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/shares-fall-japan-china-us-043403951.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "미중"
+   ],
+   "impact": "negative",
+   "importance": 2,
+   "title_ko": "일본과 중국의 주식은 2주 연속 승률을 기록하고 있다",
+   "ko_v": 6
+  },
+  {
+   "id": "b4cd2a36be6c",
+   "time": "2026-12-25T04:24:13Z",
+   "source": "BeInCrypto",
+   "title": "What Happens to Bitcoin After a Long Dollar Index Streak Ends?",
+   "link": "https://beincrypto.com/dollar-index-streak-ends-bitcoin-history/?utm_source=yahoo&utm_medium=syndication",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "달러",
+    "크립토"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "긴 달러 인덱스 행렬이 끝나면 비트코인에 무슨 일이 일어날까요?",
+   "ko_v": 6
+  }
+ ],
+ "company": [
+  {
+   "id": "0d07f0e292e8",
+   "time": "2026-12-26T19:00:05Z",
+   "source": "Benzinga",
+   "title": "'Pushing for This Is a Mistake': Hugging Face CEO Clément Delangue Counters Elizabeth Warren's Call for DOJ Scrutiny of Nvidia Deal",
+   "link": "https://finance.yahoo.com/technology/ai/articles/pushing-mistake-hugging-face-ceo-190005863.html",
+   "kind": "company",
+   "tickers": [
+    "NVDA"
+   ],
+   "topics": [
+    "규제"
+   ],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "'이 일을 추진하는 것은 실수': Hugging Face CEO 클레멘트 델랑루는 엔비디아 거래에 대한 법무부 조사를 요구하는 엘리자베스 워렌의 요구에 반발",
+   "ko_v": 6
+  },
+  {
+   "id": "5bf5d6c737e5",
+   "time": "2026-12-26T18:06:48Z",
+   "source": "TIKR",
+   "title": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
+   "link": "https://www.tikr.com/blog/tesla-got-a-cybercab-out-to-a-regular-person-before-2027-and-bears-lost-a-talking-point?ref=yahoofinance&tlnk=yf-261226-wpf4m6gv",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "테슬라가 사이버카브를 \"2027년 전에 일반인에게 데려갔어요\". 그리고 곰은 대화점을 잃었습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "52c1146219c0",
+   "time": "2026-12-26T15:37:06Z",
+   "source": "TIKR",
+   "title": "SpaceX Will Be “Building More Than Amazon” in 2027, per SemiAnalysis. Can Amazon’s Capex Keep Up?",
+   "link": "https://www.tikr.com/blog/spacex-will-be-building-more-than-amazon-in-2027-per-semianalysis-can-amazons-capex-keep-up?ref=yahoofinance&tlnk=yf-261226-w5p8fxfg",
+   "kind": "company",
+   "tickers": [
+    "AMZN"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "스페이스X는 2027년에 아마존보다 더 많은 것을 건설할 것이라고 반분석에 따르면 아마존의 케이프엑스는 계속될 수 있을까?",
+   "ko_v": 6
+  },
+  {
+   "id": "6ca495d53317",
+   "time": "2026-12-26T15:20:25Z",
+   "source": "TIKR",
+   "title": "Meta’s Muse Network Is “Running Its FB Moat Playbook” on AI Agents. That’s Great News for Meta’s Ad Business",
+   "link": "https://www.tikr.com/blog/metas-muse-network-is-running-its-fb-moat-playbook-on-ai-agents-thats-great-news-for-metas-ad-business?ref=yahoofinance&tlnk=yf-261226-453wm25f",
+   "kind": "company",
+   "tickers": [
+    "META"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "메타의 뮤즈네트워크는 인공지능 에이전트에 대한 FB 매트 플레이북을 운영하고 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "52bc7080d6f7",
+   "time": "2026-12-26T15:20:22Z",
+   "source": "TIKR",
+   "title": "Apple “Will Get Consumer AI Right,” per Josh Brown. Mark Gurman Says It Can’t Catch Up. Who’s Right?",
+   "link": "https://www.tikr.com/blog/apple-will-get-consumer-ai-right-per-josh-brown-mark-gurman-says-it-cant-catch-up-whos-right?ref=yahoofinance&tlnk=yf-261226-3wrxp6x8",
+   "kind": "company",
+   "tickers": [
+    "AAPL"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "애플 \"소비자 인공지능이 옳을 것\" (Josh Brown)",
+   "ko_v": 6
+  },
+  {
+   "id": "9c8637439337",
+   "time": "2026-12-26T14:00:00Z",
+   "source": "Yahoo Finance",
+   "title": "Apple and Warren Buffett's Berkshire Hathaway were the AI trade's best hedges in 2026: Chart of the Day",
+   "link": "https://finance.yahoo.com/markets/article/apple-and-warren-buffetts-berkshire-hathaway-were-the-ai-trades-best-hedges-in-2026-chart-of-the-day-140000019.html",
+   "kind": "company",
+   "tickers": [
+    "AAPL"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "애플과 워런 버핏의 '버크셔 해서웨이'는 2026년 인공지능 거래에서 가장 좋은 헤지가었습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "213f21992577",
+   "time": "2026-12-26T12:50:57Z",
+   "source": "TIKR",
+   "title": "Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect",
+   "link": "https://www.tikr.com/blog/opinion-semis-are-the-area-that-could-see-more-buybacks-this-year-nvidia-and-broadcom-holders-should-collect?ref=yahoofinance&tlnk=yf-261226-wc7j4496",
+   "kind": "company",
+   "tickers": [
+    "AVGO"
+   ],
+   "topics": [],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "의견: 세미스는 \"올해 더 많은 바이백을 볼 수 있는 지역\"입니다. 엔비디아와 브로드컴 소유자는 모아야 합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "689ff01e5c5b",
+   "time": "2026-12-26T12:43:18Z",
+   "source": "Washington Post",
+   "title": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
+   "link": "https://washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "트럭은 전기차를 기다렸어 테슬라가 준비됐어요",
+   "ko_v": 6
+  },
+  {
+   "id": "a24263c5884f",
+   "time": "2026-12-26T12:00:00Z",
+   "source": "The Telegraph",
+   "title": "Tesla gears up for UK household energy launch",
+   "link": "https://www.telegraph.co.uk/business/2026/12/26/tesla-gears-up-for-household-energy-launch/",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "테슬라는 영국 가정 에너지 출시를 준비하고 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "ae75e9cb183d",
+   "time": "2026-12-26T07:19:53Z",
+   "source": "Stocktwits",
+   "title": "Michael Burry Warns Netflix Could Make A 'Big Dumb Deal' After Warner Bros Discovery Setback — Turns Bullish On Broadcom",
+   "link": "https://stocktwits.com/news-articles/markets/equity/michael-burry-warns-netflix-big-dumb-deal-warner-bros-setback-bullish-broadcom/cNd8Ck4RaB4",
+   "kind": "company",
+   "tickers": [
+    "AVGO"
+   ],
+   "topics": [],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "마이클 버리 (Michael Burry) 는 넷플릭스가 워너 브라더스 디스커버리 역전 이후 '빅 더미드 딜'을 만들 수 있다고 경고하고, 브로드컴에서 황소화되고 있다",
+   "ko_v": 6
+  },
+  {
+   "id": "1cc69295118d",
+   "time": "2026-12-26T06:46:46Z",
+   "source": "TIKR",
+   "title": "Tesla’s FSD Is “Still Level 2” After Twelve Years, per Jim Chanos. That’s a Problem for Tesla’s Robotaxi Valuation",
+   "link": "https://www.tikr.com/blog/teslas-fsd-is-still-level-2-after-twelve-years-per-jim-chanos-thats-a-problem-for-teslas-robotaxi-valuation?ref=yahoofinance&tlnk=yf-261226-xcjpxfq9",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "테슬라의 FSD는 12년 후에도 여전히 레벨 2입니다",
+   "ko_v": 6
+  },
+  {
+   "id": "cd59a61997cf",
+   "time": "2026-12-26T05:42:48Z",
+   "source": "TIKR",
+   "title": "Palantir’s Alex Karp “Refounded His Company,” Lifting Growth to Nearly 100%. Can It Justify the Premium?",
+   "link": "https://www.tikr.com/blog/palantirs-alex-karp-refounded-his-company-lifting-growth-to-nearly-100-can-it-justify-the-premium?ref=yahoofinance&tlnk=yf-261226-gpw92x8r",
+   "kind": "company",
+   "tickers": [
+    "PLTR"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "팔란티어의 알렉스 카프가 \"그 회사를 재구성했다\"",
+   "ko_v": 6
+  },
+  {
+   "id": "a716c5d3bd25",
+   "time": "2026-12-26T03:03:00Z",
+   "source": "TheStreet",
+   "title": "Lucid sends Elon Musk a 35,000-car message",
+   "link": "https://www.thestreet.com/automotive/lucid-scaling-robotaxi-faster-sends-elon-musk-tesla-message",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "루시드는 엘론 머스크에게 3만5천대의 메세지를 보냈습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "45709c6d51f6",
+   "time": "2026-12-25T13:15:02Z",
+   "source": "Barchart",
+   "title": "Taiwan Semiconductor (TSM) Stock Makes a Statistical Case for a Comeback",
+   "link": "https://www.barchart.com/story/news/9437767/taiwan-semiconductor-tsm-stock-makes-a-statistical-case-for-a-comeback",
+   "kind": "company",
+   "tickers": [
+    "TSM"
+   ],
+   "topics": [
+    "지정학",
+    "반도체"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "TSMC 주식은 재귀를 위한 통계적 사례입니다",
+   "ko_v": 6
+  },
+  {
+   "id": "0517ba528c74",
+   "time": "2026-12-24T22:10:06Z",
+   "source": "TipRanks",
+   "title": "Cathie Wood Loads Up on TSMC Stock, Cuts Anthropic Stake",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-loads-tsmc-stock-221006381.html",
+   "kind": "company",
+   "tickers": [
+    "TSM"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "캐시 우드는 TSMC 주식을 올리고 인트로픽 스테이크를 줄인다",
+   "ko_v": 6
+  }
+ ],
+ "errors": [
+  "미 노동통계국: 403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+ ]
+}
