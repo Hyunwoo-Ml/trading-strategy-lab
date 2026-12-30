@@ -1,26 +1,26 @@
 {
-  "run_date": "2026-12-28",
+  "run_date": "2026-12-29",
   "comparisons": [
     {
       "model_a": "baseline",
       "model_b": "technical_only",
       "mean_daily_return_a": -4.968944099374887e-06,
-      "mean_daily_return_b": 0.0016285388903633366,
-      "t_statistic": -0.6698126260064986,
-      "p_value": 0.5061868052716467,
+      "mean_daily_return_b": 0.0015959681125560698,
+      "t_statistic": -0.6699314537486961,
+      "p_value": 0.5060464503451807,
       "n_a": 23,
-      "n_b": 49,
-      "cohens_d": -0.1155538443577925,
-      "p_value_adjusted": 0.9425676124565558,
+      "n_b": 50,
+      "cohens_d": -0.11404526162195566,
+      "p_value_adjusted": 0.942523705547405,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": false,
-      "p_value_block_bootstrap": 0.4272863568215892,
+      "p_value_block_bootstrap": 0.4222888555722139,
       "governance": {
         "model_a": "baseline",
         "model_b": "technical_only",
         "verdict": "hold",
         "reasons": [
-          "not statistically significant: p=0.9426 >= alpha=0.05"
+          "not statistically significant: p=0.9425 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -29,22 +29,22 @@
       "model_a": "baseline",
       "model_b": "conservative",
       "mean_daily_return_a": -4.968944099374887e-06,
-      "mean_daily_return_b": 0.00032755672707001374,
-      "t_statistic": -0.2810101862350212,
-      "p_value": 0.7796693429087549,
+      "mean_daily_return_b": 0.0003222735540527554,
+      "t_statistic": -0.28111382381593264,
+      "p_value": 0.7795744150444189,
       "n_a": 23,
-      "n_b": 61,
-      "cohens_d": -0.042062176929427764,
-      "p_value_adjusted": 0.9425676124565558,
+      "n_b": 62,
+      "cohens_d": -0.041645100426509714,
+      "p_value_adjusted": 0.942523705547405,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": false,
-      "p_value_block_bootstrap": 0.7216391804097951,
+      "p_value_block_bootstrap": 0.7346326836581709,
       "governance": {
         "model_a": "baseline",
         "model_b": "conservative",
         "verdict": "hold",
         "reasons": [
-          "not statistically significant: p=0.9426 >= alpha=0.05"
+          "not statistically significant: p=0.9425 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -53,23 +53,23 @@
       "model_a": "baseline",
       "model_b": "price_model_1",
       "mean_daily_return_a": -4.968944099374887e-06,
-      "mean_daily_return_b": 9.230019273698944e-06,
-      "t_statistic": -0.018859790320926276,
-      "p_value": 0.9850311288454842,
+      "mean_daily_return_b": 9.045418888224965e-06,
+      "t_statistic": -0.01899842325758792,
+      "p_value": 0.9849195073662184,
       "n_a": 23,
-      "n_b": 49,
-      "cohens_d": -0.0032536785592762654,
-      "p_value_adjusted": 0.9850311288454842,
+      "n_b": 50,
+      "cohens_d": -0.0032342345285991856,
+      "p_value_adjusted": 0.9849195073662184,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": true,
-      "p_value_block_bootstrap": 0.9810094952523738,
+      "p_value_block_bootstrap": 0.984007996001999,
       "governance": {
         "model_a": "baseline",
         "model_b": "price_model_1",
         "verdict": "hold",
         "reasons": [
           "significant autocorrelation detected in at least one model's daily returns (Ljung-Box) -- the t-test's independence assumption may not hold for this comparison",
-          "not statistically significant: p=0.9850 >= alpha=0.05"
+          "not statistically significant: p=0.9849 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -78,23 +78,23 @@
       "model_a": "baseline",
       "model_b": "price_model_2",
       "mean_daily_return_a": -4.968944099374887e-06,
-      "mean_daily_return_b": -0.00024786203664961537,
-      "t_statistic": 0.21911607581573997,
-      "p_value": 0.8274886700264245,
+      "mean_daily_return_b": -0.00024290479591662306,
+      "t_statistic": 0.2190678475074025,
+      "p_value": 0.8275071201200486,
       "n_a": 23,
-      "n_b": 49,
-      "cohens_d": 0.037801412426204196,
-      "p_value_adjusted": 0.9425676124565558,
+      "n_b": 50,
+      "cohens_d": 0.03729309087342753,
+      "p_value_adjusted": 0.942523705547405,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": true,
-      "p_value_block_bootstrap": 0.7731134432783608,
+      "p_value_block_bootstrap": 0.7646176911544228,
       "governance": {
         "model_a": "baseline",
         "model_b": "price_model_2",
         "verdict": "hold",
         "reasons": [
           "significant autocorrelation detected in at least one model's daily returns (Ljung-Box) -- the t-test's independence assumption may not hold for this comparison",
-          "not statistically significant: p=0.9426 >= alpha=0.05"
+          "not statistically significant: p=0.9425 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -102,23 +102,23 @@
     {
       "model_a": "technical_only",
       "model_b": "conservative",
-      "mean_daily_return_a": 0.0016285388903633366,
-      "mean_daily_return_b": 0.00032755672707001374,
-      "t_statistic": 0.479948915196189,
-      "p_value": 0.6327568402678362,
-      "n_a": 49,
-      "n_b": 61,
-      "cohens_d": 0.09779461908314359,
-      "p_value_adjusted": 0.9425676124565558,
+      "mean_daily_return_a": 0.0015959681125560698,
+      "mean_daily_return_b": 0.0003222735540527554,
+      "t_statistic": 0.47916647500366777,
+      "p_value": 0.6332770524819956,
+      "n_a": 50,
+      "n_b": 62,
+      "cohens_d": 0.09661902481187475,
+      "p_value_adjusted": 0.942523705547405,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": false,
-      "p_value_block_bootstrap": 0.5777111444277861,
+      "p_value_block_bootstrap": 0.5687156421789106,
       "governance": {
         "model_a": "technical_only",
         "model_b": "conservative",
         "verdict": "hold",
         "reasons": [
-          "not statistically significant: p=0.9426 >= alpha=0.05"
+          "not statistically significant: p=0.9425 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -126,24 +126,24 @@
     {
       "model_a": "technical_only",
       "model_b": "price_model_1",
-      "mean_daily_return_a": 0.0016285388903633366,
-      "mean_daily_return_b": 9.230019273698944e-06,
-      "t_statistic": 0.6344485838002712,
-      "p_value": 0.5283234619856547,
-      "n_a": 49,
-      "n_b": 49,
-      "cohens_d": 0.12817797026267808,
-      "p_value_adjusted": 0.9425676124565558,
+      "mean_daily_return_a": 0.0015959681125560698,
+      "mean_daily_return_b": 9.045418888224965e-06,
+      "t_statistic": 0.6345269280123903,
+      "p_value": 0.5282211987041769,
+      "n_a": 50,
+      "n_b": 50,
+      "cohens_d": 0.12690538560247808,
+      "p_value_adjusted": 0.942523705547405,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": true,
-      "p_value_block_bootstrap": 0.4452773613193403,
+      "p_value_block_bootstrap": 0.4357821089455272,
       "governance": {
         "model_a": "technical_only",
         "model_b": "price_model_1",
         "verdict": "hold",
         "reasons": [
           "significant autocorrelation detected in at least one model's daily returns (Ljung-Box) -- the t-test's independence assumption may not hold for this comparison",
-          "not statistically significant: p=0.9426 >= alpha=0.05"
+          "not statistically significant: p=0.9425 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -151,24 +151,24 @@
     {
       "model_a": "technical_only",
       "model_b": "price_model_2",
-      "mean_daily_return_a": 0.0016285388903633366,
-      "mean_daily_return_b": -0.00024786203664961537,
-      "t_statistic": 0.7004485371282805,
-      "p_value": 0.4860717743399534,
-      "n_a": 49,
-      "n_b": 49,
-      "cohens_d": 0.14151197442160124,
-      "p_value_adjusted": 0.9425676124565558,
+      "mean_daily_return_a": 0.0015959681125560698,
+      "mean_daily_return_b": -0.00024290479591662306,
+      "t_statistic": 0.7005392642137171,
+      "p_value": 0.4859662537580132,
+      "n_a": 50,
+      "n_b": 50,
+      "cohens_d": 0.14010785284274344,
+      "p_value_adjusted": 0.942523705547405,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": true,
-      "p_value_block_bootstrap": 0.39430284857571213,
+      "p_value_block_bootstrap": 0.383808095952024,
       "governance": {
         "model_a": "technical_only",
         "model_b": "price_model_2",
         "verdict": "hold",
         "reasons": [
           "significant autocorrelation detected in at least one model's daily returns (Ljung-Box) -- the t-test's independence assumption may not hold for this comparison",
-          "not statistically significant: p=0.9426 >= alpha=0.05"
+          "not statistically significant: p=0.9425 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -176,24 +176,24 @@
     {
       "model_a": "conservative",
       "model_b": "price_model_1",
-      "mean_daily_return_a": 0.00032755672707001374,
-      "mean_daily_return_b": 9.230019273698944e-06,
-      "t_statistic": 0.22697038689585694,
-      "p_value": 0.8209182316904178,
-      "n_a": 61,
-      "n_b": 49,
-      "cohens_d": 0.04116600321880632,
-      "p_value_adjusted": 0.9425676124565558,
+      "mean_daily_return_a": 0.0003222735540527554,
+      "mean_daily_return_b": 9.045418888224965e-06,
+      "t_statistic": 0.22728723660434227,
+      "p_value": 0.8206653861377315,
+      "n_a": 62,
+      "n_b": 50,
+      "cohens_d": 0.04087966266083676,
+      "p_value_adjusted": 0.942523705547405,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": true,
-      "p_value_block_bootstrap": 0.7821089455272364,
+      "p_value_block_bootstrap": 0.777111444277861,
       "governance": {
         "model_a": "conservative",
         "model_b": "price_model_1",
         "verdict": "hold",
         "reasons": [
           "significant autocorrelation detected in at least one model's daily returns (Ljung-Box) -- the t-test's independence assumption may not hold for this comparison",
-          "not statistically significant: p=0.9426 >= alpha=0.05"
+          "not statistically significant: p=0.9425 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -201,24 +201,24 @@
     {
       "model_a": "conservative",
       "model_b": "price_model_2",
-      "mean_daily_return_a": 0.00032755672707001374,
-      "mean_daily_return_b": -0.00024786203664961537,
-      "t_statistic": 0.35488557898080947,
-      "p_value": 0.7233688592385922,
-      "n_a": 61,
-      "n_b": 49,
-      "cohens_d": 0.06679537718367203,
-      "p_value_adjusted": 0.9425676124565558,
+      "mean_daily_return_a": 0.0003222735540527554,
+      "mean_daily_return_b": -0.00024290479591662306,
+      "t_statistic": 0.3549923860463047,
+      "p_value": 0.7232761179076845,
+      "n_a": 62,
+      "n_b": 50,
+      "cohens_d": 0.06621065402749797,
+      "p_value_adjusted": 0.942523705547405,
       "autocorrelation_warning_a": false,
       "autocorrelation_warning_b": true,
-      "p_value_block_bootstrap": 0.6511744127936032,
+      "p_value_block_bootstrap": 0.6531734132933533,
       "governance": {
         "model_a": "conservative",
         "model_b": "price_model_2",
         "verdict": "hold",
         "reasons": [
           "significant autocorrelation detected in at least one model's daily returns (Ljung-Box) -- the t-test's independence assumption may not hold for this comparison",
-          "not statistically significant: p=0.9426 >= alpha=0.05"
+          "not statistically significant: p=0.9425 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
@@ -226,24 +226,24 @@
     {
       "model_a": "price_model_1",
       "model_b": "price_model_2",
-      "mean_daily_return_a": 9.230019273698944e-06,
-      "mean_daily_return_b": -0.00024786203664961537,
-      "t_statistic": 0.19186160672463834,
-      "p_value": 0.8483108512109002,
-      "n_a": 49,
-      "n_b": 49,
-      "cohens_d": 0.03876189804695379,
-      "p_value_adjusted": 0.9425676124565558,
+      "mean_daily_return_a": 9.045418888224965e-06,
+      "mean_daily_return_b": -0.00024290479591662306,
+      "t_statistic": 0.1919002039419671,
+      "p_value": 0.8482713349926645,
+      "n_a": 50,
+      "n_b": 50,
+      "cohens_d": 0.038380040788393424,
+      "p_value_adjusted": 0.942523705547405,
       "autocorrelation_warning_a": true,
       "autocorrelation_warning_b": true,
-      "p_value_block_bootstrap": 0.8015992003998001,
+      "p_value_block_bootstrap": 0.816591704147926,
       "governance": {
         "model_a": "price_model_1",
         "model_b": "price_model_2",
         "verdict": "hold",
         "reasons": [
           "significant autocorrelation detected in at least one model's daily returns (Ljung-Box) -- the t-test's independence assumption may not hold for this comparison",
-          "not statistically significant: p=0.9426 >= alpha=0.05"
+          "not statistically significant: p=0.9425 >= alpha=0.05"
         ],
         "consecutive_advantage_days_a": null
       }
