@@ -1,0 +1,417 @@
+{
+ "generated_at": "2027-01-02T11:21:45Z",
+ "macro": [
+  {
+   "id": "3a4867b60f2c",
+   "time": "2027-01-02T10:46:13Z",
+   "source": "Investing.com",
+   "title": "Oil-linked crypto futures surge on Hyperliquid after US-Israel strikes on Iran",
+   "link": "https://finance.yahoo.com/markets/crypto/articles/oil-linked-crypto-futures-surge-104613525.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가",
+    "지정학",
+    "크립토"
+   ],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "석유와 연결된 암호화폐 선물은 이란에 대한 미-이스라엘 공격 이후 하이퍼 리quid에서 급증했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "03da7db13bc8",
+   "time": "2027-01-02T08:31:05Z",
+   "source": "Reuters",
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "link": "https://finance.yahoo.com/energy/articles/renewed-attacks-iran-put-fresh-042517201.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가",
+    "지정학"
+   ],
+   "impact": "neutral",
+   "importance": 2,
+   "title_ko": "이란에 대한 공격은 석유 가격에 새로운 상승 압력을 가했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "67bceb9351a5",
+   "time": "2027-01-01T23:40:21Z",
+   "source": "Yahoo Finance",
+   "title": "US and Israel launch major new round of strikes on Iran, raising prospect of renewed market disruption",
+   "link": "https://finance.yahoo.com/economy/article/us-and-israel-launch-major-new-round-of-strikes-on-iran-raising-prospect-of-renewed-market-disruption-234021853.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "지정학"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "미국과 이스라엘은 이란에 대한 대규모 새로운 라운드 공격을 시작하여 시장의 재발전 가능성을 높였습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "de9df4550ee9",
+   "time": "2027-01-01T03:51:25Z",
+   "source": "IntelliNews",
+   "title": "China's yuan basket puts euro ahead of dollar for first time",
+   "link": "http://www.intellinews.com/chinas-yuan-basket-puts-euro-ahead-of-dollar-for-first-time/",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "미중",
+    "달러"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "중국의 유안 바구니가 처음으로 달러보다 유로를 앞두고 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "cbd869877ce7",
+   "time": "2026-12-31T21:47:44Z",
+   "source": "AFP",
+   "title": "Stocks end tumultuous year on a low note, oil surges on Iran war fears",
+   "link": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-track-wall-st-022641780.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가",
+    "지정학"
+   ],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "주식은 격동적인 해를 낮게 끝내고, 이란 전쟁에 대한 우려로 석유가 급증했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "7fe8a1950c19",
+   "time": "2026-12-31T20:21:40Z",
+   "source": "Barchart",
+   "title": "Dollar Rallies on Crude Oil Strength and Soaring T-Note Yields",
+   "link": "https://www.barchart.com/story/news/9498273/dollar-rallies-on-crude-oil-strength-and-soaring-t-note-yields",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가",
+    "채권",
+    "달러"
+   ],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "원유 강점과 급증하는 T-노트 수익률에 대한 달러 상승",
+   "ko_v": 6
+  },
+  {
+   "id": "54378525769f",
+   "time": "2026-12-31T19:06:49Z",
+   "source": "TipRanks",
+   "title": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
+   "link": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "미중"
+   ],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "트럼프는 중국 자동차에 대한 15년 미국 금지 조약을 체결했지만, BYD와 NIO 주식은 별다른 스트레스를 보이지 않는다",
+   "ko_v": 6
+  },
+  {
+   "id": "1e153d19e8c5",
+   "time": "2026-12-31T13:24:57Z",
+   "source": "MT Newswires",
+   "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Thursday Amid Oil Surge",
+   "link": "https://finance.yahoo.com/markets/articles/exchange-traded-funds-equity-futures-132457833.html",
+   "kind": "macro",
+   "tickers": [],
+   "topics": [
+    "유가"
+   ],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "ETFs, 주가지수 선물",
+   "ko_v": 6
+  }
+ ],
+ "company": [
+  {
+   "id": "1812298038ae",
+   "time": "2027-01-02T11:00:00Z",
+   "source": "The Telegraph",
+   "title": "Musk needs new plan for Tesla after SpaceX mega-deal collapses",
+   "link": "https://uk.finance.yahoo.com/news/musk-needs-plan-tesla-spacex-110000421.html",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "머스크는 테슬라를 위한 새로운 계획이 필요해요",
+   "ko_v": 6
+  },
+  {
+   "id": "dd82647bd230",
+   "time": "2027-01-02T09:56:02Z",
+   "source": "Stocktwits",
+   "title": "Gary Black Compares Tesla Bulls To Titanic Captain, Says Robotaxi Success Isn't Enough To Save TSLA Stock — 'Never Saw The Giant Iceberg'",
+   "link": "https://stocktwits.com/news-articles/markets/equity/gary-black-tesla-bulls-titanic-captain-robotaxi-not-enough-save-tsla-stock/cAuXvAyRaW0",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "게리 블랙은 테슬라 툴러를 타이타닉 캡틴과 비교하고, 로보택시의 성공이 TSLA 주식을 구하기에는 충분하지 않다고 말한다",
+   "ko_v": 6
+  },
+  {
+   "id": "52c9fc6de557",
+   "time": "2027-01-02T06:33:33Z",
+   "source": "Stocktwits",
+   "title": "Dan Ives Says Microsoft Is The ‘Most Underrated’ Big Tech Stock, Sees Shares Soaring Over 53% To $700",
+   "link": "https://stocktwits.com/news-articles/markets/equity/dan-ives-microsoft-stock-most-underrated-msft-stock-price-target-700/cAuXqXKRaWQ",
+   "kind": "company",
+   "tickers": [
+    "MSFT"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "댄 이브스는 마이크로소프트가 '최저평가'된 빅테크 주식이라고 말했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "28b1b6abf104",
+   "time": "2027-01-01T22:37:00Z",
+   "source": "Fortune",
+   "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+   "link": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html",
+   "kind": "company",
+   "tickers": [
+    "GOOGL"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "Hochul는 오픈AI, 구글과 머스크의 스페이스X에 인공지능 재난을 보고하기 위해 72시간을 주지만 법의 대부분의 트리거들은 먼저 피해가 발생하도록 요구합니다",
+   "ko_v": 6
+  },
+  {
+   "id": "6c871338e442",
+   "time": "2027-01-01T21:05:01Z",
+   "source": "TIKR",
+   "title": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
+   "link": "https://www.tikr.com/blog/opinion-meta-could-benefit-from-an-ai-bust-per-dan-niles-here-are-his-other-2027-picks?ref=yahoofinance&tlnk=yf-270101-3f772mxp",
+   "kind": "company",
+   "tickers": [
+    "META"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "의견: Dan Niles의 \"메타는 인공지능 충돌에서 이익을 얻을 수 있다\"",
+   "ko_v": 6
+  },
+  {
+   "id": "b82d0a163932",
+   "time": "2027-01-01T19:08:51Z",
+   "source": "BeInCrypto",
+   "title": "Tesla Stock Had Its Worst Year Since 2022, Despite Growing Sales. Why?",
+   "link": "https://beincrypto.com/why-tesla-stock-fell-despite-big-sales/?utm_source=yahoo&utm_medium=syndication",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "테슬라 주식은 매출 증가에도 불구하고 2022 년 이후 최악의 해를 보냈습니다. 왜?",
+   "ko_v": 6
+  },
+  {
+   "id": "d25191e4d4ad",
+   "time": "2027-01-01T19:03:00Z",
+   "source": "TheStreet",
+   "title": "Tesla faces a looming test that could redefine its future",
+   "link": "https://www.thestreet.com/investing/tesla-2027-ai-spending-test",
+   "kind": "company",
+   "tickers": [
+    "TSLA"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "테슬라는 앞으로의 미래를 재정립할 수 있는 시험에 직면해 있습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "dcd9625d3085",
+   "time": "2027-01-01T18:36:24Z",
+   "source": "TIKR",
+   "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+   "link": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq",
+   "kind": "company",
+   "tickers": [
+    "AVGO"
+   ],
+   "topics": [
+    "실적"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "의견: 브로드컴, 마이크론 및 엔비디아 \"내년도 아주 잘 해야 한다\" (Bryn Talkington)",
+   "ko_v": 6
+  },
+  {
+   "id": "7b596430254e",
+   "time": "2027-01-01T18:32:37Z",
+   "source": "TheStreet",
+   "title": "Oracle and Broadcom line up $15.7 billion bet on OpenAI",
+   "link": "https://www.thestreet.com/technology/oracle-and-broadcom-line-up-15-7-billion-bet-on-openai",
+   "kind": "company",
+   "tickers": [
+    "AVGO"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "오라클과 브로드컴은 오픈AI에 대한 157억 달러의 베팅",
+   "ko_v": 6
+  },
+  {
+   "id": "fd4ee853375e",
+   "time": "2027-01-01T17:29:44Z",
+   "source": "Barchart",
+   "title": "Apple Stock Is Treading Water - But This AAPL Play Has Made Serious Money",
+   "link": "https://www.barchart.com/story/news/9506594/apple-stock-is-treading-water-but-this-aapl-play-has-made-serious-money",
+   "kind": "company",
+   "tickers": [
+    "AAPL"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "애플 주식은 물을 다르고 있지만 이 AAPL 플레이는 심각한 돈을 벌었습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "6d83965a954e",
+   "time": "2027-01-01T17:07:15Z",
+   "source": "TIKR",
+   "title": "AI Compute Is “Really a Race of Two,” Nvidia and Broadcom, per Gil Luria. So Where Does That Leave AMD?",
+   "link": "https://www.tikr.com/blog/ai-compute-is-really-a-race-of-two-nvidia-and-broadcom-per-gil-luria-so-where-does-that-leave-amd?ref=yahoofinance&tlnk=yf-270101-jqqv52pr",
+   "kind": "company",
+   "tickers": [
+    "AVGO"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "AI 컴퓨팅은 Gil Luria에 따르면 엔비디아와 브로드컴의 \"진짜 두 사람의 경주\"입니다. 그렇다면 AMD는 어디에 남나요?",
+   "ko_v": 6
+  },
+  {
+   "id": "cede2e316e17",
+   "time": "2027-01-01T15:36:44Z",
+   "source": "TIKR",
+   "title": "Schumer Calls AI Guardrails “a Top Priority” for the New Democratic Majority. That’s a Big Risk for Alphabet and Meta",
+   "link": "https://www.tikr.com/blog/schumer-calls-ai-guardrails-a-top-priority-for-the-new-democratic-majority-thats-a-big-risk-for-alphabet-and-meta?ref=yahoofinance&tlnk=yf-270101-fr5qw4qm",
+   "kind": "company",
+   "tickers": [
+    "META"
+   ],
+   "topics": [
+    "AI"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "슈머는 인공지능 경호를 \"신민주주의 다수당의 최우선 과제\"라고 부릅니다",
+   "ko_v": 6
+  },
+  {
+   "id": "3b2314b44ecb",
+   "time": "2027-01-01T15:34:06Z",
+   "source": "Starter Story",
+   "title": "$6K/month teaching Microsoft Excel",
+   "link": "https://starterstory.videonest.co/videos/1787633/6k-month-teaching-microsoft-excel-iX2hC3YLw3",
+   "kind": "company",
+   "tickers": [
+    "MSFT"
+   ],
+   "topics": [],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "6만 달러/월 교육 마이크로소프트 엑셀",
+   "ko_v": 6
+  },
+  {
+   "id": "2b9973cb6395",
+   "time": "2027-01-01T13:38:07Z",
+   "source": "TIKR",
+   "title": "Trump Warns the Chip Law Could Make a Chinese Invasion of Taiwan “Inevitable.” TSMC Holders Can’t Shrug That Off",
+   "link": "https://www.tikr.com/blog/trump-warns-the-chip-law-could-make-a-chinese-invasion-of-taiwan-inevitable-tsmc-holders-cant-shrug-that-off?ref=yahoofinance&tlnk=yf-270101-g6xf3wm6",
+   "kind": "company",
+   "tickers": [
+    "TSM"
+   ],
+   "topics": [
+    "미중",
+    "지정학",
+    "반도체"
+   ],
+   "impact": "negative",
+   "importance": 1,
+   "title_ko": "트럼프는 반도체 법이 타이완에 대한 중국 침략을 \" 불가피하게 만들 수 있다\"고 경고했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "f63599d98e10",
+   "time": "2027-01-01T12:07:47Z",
+   "source": "TIKR",
+   "title": "Palantir Guided to 91% Revenue Growth, but Its Stock Is Up Just 18% in a Year. Time to Buy?",
+   "link": "https://www.tikr.com/blog/palantir-guided-to-91-revenue-growth-but-its-stock-is-up-just-18-in-a-year-time-to-buy?ref=yahoofinance&tlnk=yf-270101-x58h38gr",
+   "kind": "company",
+   "tickers": [
+    "PLTR"
+   ],
+   "topics": [
+    "실적"
+   ],
+   "impact": "neutral",
+   "importance": 1,
+   "title_ko": "팔란티어 매출이 91% 증가했지만 주가는 1년 만에 18% 상승했습니다",
+   "ko_v": 6
+  },
+  {
+   "id": "44b96ecbcde4",
+   "time": "2027-01-01T11:47:24Z",
+   "source": "TIKR",
+   "title": "Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What’s the Catch?",
+   "link": "https://www.tikr.com/blog/palantir-crosses-a-500-billion-valuation-as-its-biggest-pentagon-contract-surges-so-whats-the-catch?ref=yahoofinance&tlnk=yf-270101-9g5r7whh",
+   "kind": "company",
+   "tickers": [
+    "PLTR"
+   ],
+   "topics": [],
+   "impact": "positive",
+   "importance": 1,
+   "title_ko": "팔란티어 5,000억 달러 규모를 넘어서고 있습니다",
+   "ko_v": 6
+  }
+ ],
+ "errors": [
+  "미 노동통계국: 403 Client Error: Forbidden for url: https://www.bls.gov/feed/bls_latest.rss"
+ ]
+}
